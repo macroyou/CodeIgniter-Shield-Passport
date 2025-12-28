@@ -1,0 +1,7 @@
+writable/cache/*
+writable/datafile/*
+writable/debugbar/*
+writable/logs/*
+writable/session/*
+writable/template/*
+writable/uploads/*
