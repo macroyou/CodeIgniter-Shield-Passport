@@ -1,0 +1,1777 @@
+CRITICAL - 2025-12-18 06:43:08 --> Error: Call to a member function routes() on null
+[Method: CLI, Route: /]
+in APPPATH\Config\Routes.php on line 11.
+ 1 SYSTEMPATH\Router\RouteCollection.php(339): require()
+ 2 SYSTEMPATH\CLI\Console.php(41): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 3 SYSTEMPATH\Boot.php(388): CodeIgniter\CLI\Console->run()
+ 4 SYSTEMPATH\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 5 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-12-18 06:43:17 --> Error: Call to a member function routes() on null
+[Method: CLI, Route: migrate]
+in APPPATH\Config\Routes.php on line 11.
+ 1 SYSTEMPATH\Router\RouteCollection.php(339): require()
+ 2 SYSTEMPATH\CLI\Console.php(41): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 3 SYSTEMPATH\Boot.php(388): CodeIgniter\CLI\Console->run()
+ 4 SYSTEMPATH\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 5 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-12-18 06:49:42 --> Error: Call to a member function routes() on null
+[Method: CLI, Route: migrate]
+in APPPATH\Config\Routes.php on line 11.
+ 1 SYSTEMPATH\Router\RouteCollection.php(339): require()
+ 2 SYSTEMPATH\CLI\Console.php(41): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 3 SYSTEMPATH\Boot.php(388): CodeIgniter\CLI\Console->run()
+ 4 SYSTEMPATH\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 5 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-12-18 06:53:56 --> Error: Class "CodeIgniter\Shield\Config\Services" not found
+[Method: CLI, Route: migrate]
+in APPPATH\Config\Services.php on line 29.
+ 1 SYSTEMPATH\Config\BaseService.php(321): Config\Services::auth()
+ 2 SYSTEMPATH\Config\BaseService.php(202): CodeIgniter\Config\BaseService::__callStatic('auth', [])
+ 3 SYSTEMPATH\Common.php(995): CodeIgniter\Config\BaseService::get('auth')
+ 4 APPPATH\Config\Routes.php(13): service('auth')
+ 5 SYSTEMPATH\Router\RouteCollection.php(339): require('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Config\\Routes.php')
+ 6 SYSTEMPATH\CLI\Console.php(41): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 7 SYSTEMPATH\Boot.php(388): CodeIgniter\CLI\Console->run()
+ 8 SYSTEMPATH\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 9 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2025-12-18 06:56:34 --> mysqli_sql_exception: Index column size too large. The maximum column size is 767 bytes. in D:\repos\fanqulab\passport_cursor\usercenter\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `m...', 0)
+#1 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `m...')
+#2 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `m...')
+#3 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `m...')
+#4 D:\repos\fanqulab\passport_cursor\usercenter\app\Database\Migrations\2024-01-01-000001_create_shield_tables.php(180): CodeIgniter\Database\Forge->createTable('my_auth_identit...', false, Array)
+#5 D:\repos\fanqulab\passport_cursor\usercenter\app\Database\Migrations\2024-01-01-000001_create_shield_tables.php(79): App\Database\Migrations\CreateShieldTables->createTable('auth_identities')
+#6 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateShieldTables->up()
+#7 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#8 D:\repos\fanqulab\passport_cursor\usercenter\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#9 D:\repos\fanqulab\passport_cursor\usercenter\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 D:\repos\fanqulab\passport_cursor\usercenter\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 D:\repos\fanqulab\passport_cursor\usercenter\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#12 D:\repos\fanqulab\passport_cursor\usercenter\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 D:\repos\fanqulab\passport_cursor\usercenter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+ERROR - 2025-12-18 07:03:46 --> mysqli_sql_exception: Table 'my_users' already exists in D:\repos\fanqulab\passport_cursor\usercenter\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `m...', 0)
+#1 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `m...')
+#2 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `m...')
+#3 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `m...')
+#4 D:\repos\fanqulab\passport_cursor\usercenter\app\Database\Migrations\2024-01-01-000001_create_shield_tables.php(180): CodeIgniter\Database\Forge->createTable('my_users', false, Array)
+#5 D:\repos\fanqulab\passport_cursor\usercenter\app\Database\Migrations\2024-01-01-000001_create_shield_tables.php(55): App\Database\Migrations\CreateShieldTables->createTable('users')
+#6 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateShieldTables->up()
+#7 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#8 D:\repos\fanqulab\passport_cursor\usercenter\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#9 D:\repos\fanqulab\passport_cursor\usercenter\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 D:\repos\fanqulab\passport_cursor\usercenter\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 D:\repos\fanqulab\passport_cursor\usercenter\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#12 D:\repos\fanqulab\passport_cursor\usercenter\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 D:\repos\fanqulab\passport_cursor\usercenter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+ERROR - 2025-12-18 07:05:25 --> mysqli_sql_exception: Table 'lab_passport_cursor.my_settings' doesn't exist in D:\repos\fanqulab\passport_cursor\usercenter\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\repos\fanqulab\passport_cursor\usercenter\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\repos\fanqulab\passport_cursor\usercenter\app\ThirdParty\settings\src\Handlers\DatabaseHandler.php(218): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\repos\fanqulab\passport_cursor\usercenter\app\ThirdParty\settings\src\Handlers\DatabaseHandler.php(54): CodeIgniter\Settings\Handlers\DatabaseHandler->hydrate(NULL)
+#6 D:\repos\fanqulab\passport_cursor\usercenter\app\ThirdParty\settings\src\Settings.php(60): CodeIgniter\Settings\Handlers\DatabaseHandler->has('Config\\Auth', 'sessionConfig', NULL)
+#7 D:\repos\fanqulab\passport_cursor\usercenter\app\ThirdParty\settings\src\Helpers\setting_helper.php(25): CodeIgniter\Settings\Settings->get('Auth.sessionCon...')
+#8 D:\repos\fanqulab\passport_cursor\usercenter\app\ThirdParty\shield\src\Authentication\Authenticators\Session.php(682): setting('Auth.sessionCon...')
+#9 D:\repos\fanqulab\passport_cursor\usercenter\app\ThirdParty\shield\src\Authentication\Authenticators\Session.php(700): CodeIgniter\Shield\Authentication\Authenticators\Session->getSessionUserInfo()
+#10 D:\repos\fanqulab\passport_cursor\usercenter\app\ThirdParty\shield\src\Authentication\Authenticators\Session.php(387): CodeIgniter\Shield\Authentication\Authenticators\Session->getSessionUserKey('id')
+#11 D:\repos\fanqulab\passport_cursor\usercenter\app\ThirdParty\shield\src\Authentication\Authenticators\Session.php(371): CodeIgniter\Shield\Authentication\Authenticators\Session->checkUserState()
+#12 D:\repos\fanqulab\passport_cursor\usercenter\app\ThirdParty\shield\src\Auth.php(189): CodeIgniter\Shield\Authentication\Authenticators\Session->loggedIn()
+#13 D:\repos\fanqulab\passport_cursor\usercenter\app\ThirdParty\shield\src\Collectors\Auth.php(76): CodeIgniter\Shield\Auth->__call('loggedIn', Array)
+#14 D:\repos\fanqulab\passport_cursor\usercenter\system\Debug\Toolbar\Collectors\BaseCollector.php(228): CodeIgniter\Shield\Collectors\Auth->display()
+#15 D:\repos\fanqulab\passport_cursor\usercenter\system\Debug\Toolbar.php(95): CodeIgniter\Debug\Toolbar\Collectors\BaseCollector->getAsArray()
+#16 D:\repos\fanqulab\passport_cursor\usercenter\system\Debug\Toolbar.php(391): CodeIgniter\Debug\Toolbar->run(1766041525.5325, 0.0355, Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response))
+#17 D:\repos\fanqulab\passport_cursor\usercenter\system\Filters\DebugToolbar.php(44): CodeIgniter\Debug\Toolbar->prepare(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response))
+#18 D:\repos\fanqulab\passport_cursor\usercenter\system\Filters\Filters.php(278): CodeIgniter\Filters\DebugToolbar->after(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), NULL)
+#19 D:\repos\fanqulab\passport_cursor\usercenter\system\Filters\Filters.php(364): CodeIgniter\Filters\Filters->runAfter(Array)
+#20 D:\repos\fanqulab\passport_cursor\usercenter\system\CodeIgniter.php(407): CodeIgniter\Filters\Filters->runRequired('after')
+#21 D:\repos\fanqulab\passport_cursor\usercenter\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->runRequiredAfterFilters(Object(CodeIgniter\Filters\Filters))
+#22 D:\repos\fanqulab\passport_cursor\usercenter\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#23 D:\repos\fanqulab\passport_cursor\usercenter\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#24 D:\repos\fanqulab\passport_cursor\usercenter\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#25 D:\repos\fanqulab\passport_cursor\usercenter\system\rewrite.php(44): require_once('D:\\repos\\fanqul...')
+#26 {main}
+CRITICAL - 2025-12-18 07:05:25 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'lab_passport_cursor.my_settings' doesn't exist
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `my_settings`
+WHERE `context` IS NULL', [], false)
+ 2 APPPATH\ThirdParty\settings\src\Handlers\DatabaseHandler.php(218): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\ThirdParty\settings\src\Handlers\DatabaseHandler.php(54): CodeIgniter\Settings\Handlers\DatabaseHandler->hydrate(null)
+ 4 APPPATH\ThirdParty\settings\src\Settings.php(60): CodeIgniter\Settings\Handlers\DatabaseHandler->has('Config\\Auth', 'sessionConfig', null)
+ 5 APPPATH\ThirdParty\settings\src\Helpers\setting_helper.php(25): CodeIgniter\Settings\Settings->get('Auth.sessionConfig')
+ 6 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(682): setting('Auth.sessionConfig')
+ 7 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(700): CodeIgniter\Shield\Authentication\Authenticators\Session->getSessionUserInfo()
+ 8 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(387): CodeIgniter\Shield\Authentication\Authenticators\Session->getSessionUserKey('id')
+ 9 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(371): CodeIgniter\Shield\Authentication\Authenticators\Session->checkUserState()
+10 APPPATH\ThirdParty\shield\src\Auth.php(189): CodeIgniter\Shield\Authentication\Authenticators\Session->loggedIn()
+11 APPPATH\ThirdParty\shield\src\Collectors\Auth.php(76): CodeIgniter\Shield\Auth->__call('loggedIn', [])
+12 SYSTEMPATH\Debug\Toolbar\Collectors\BaseCollector.php(228): CodeIgniter\Shield\Collectors\Auth->display()
+13 SYSTEMPATH\Debug\Toolbar.php(95): CodeIgniter\Debug\Toolbar\Collectors\BaseCollector->getAsArray()
+14 SYSTEMPATH\Debug\Toolbar.php(391): CodeIgniter\Debug\Toolbar->run(1766041525.532481, 0.0355, Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response))
+15 SYSTEMPATH\Filters\DebugToolbar.php(44): CodeIgniter\Debug\Toolbar->prepare(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response))
+16 SYSTEMPATH\Filters\Filters.php(278): CodeIgniter\Filters\DebugToolbar->after(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), null)
+17 SYSTEMPATH\Filters\Filters.php(364): CodeIgniter\Filters\Filters->runAfter([...])
+18 SYSTEMPATH\CodeIgniter.php(407): CodeIgniter\Filters\Filters->runRequired('after')
+19 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->runRequiredAfterFilters(Object(CodeIgniter\Filters\Filters))
+20 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+21 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+22 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+23 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 07:05:25 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'lab_passport_cursor.my_settings' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `my_settings`
+WHERE `context` IS NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `my_settings`
+WHERE `context` IS NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `my_settings`
+WHERE `context` IS NULL', [], false)
+ 4 APPPATH\ThirdParty\settings\src\Handlers\DatabaseHandler.php(218): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\ThirdParty\settings\src\Handlers\DatabaseHandler.php(54): CodeIgniter\Settings\Handlers\DatabaseHandler->hydrate(null)
+ 6 APPPATH\ThirdParty\settings\src\Settings.php(60): CodeIgniter\Settings\Handlers\DatabaseHandler->has('Config\\Auth', 'sessionConfig', null)
+ 7 APPPATH\ThirdParty\settings\src\Helpers\setting_helper.php(25): CodeIgniter\Settings\Settings->get('Auth.sessionConfig')
+ 8 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(682): setting('Auth.sessionConfig')
+ 9 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(700): CodeIgniter\Shield\Authentication\Authenticators\Session->getSessionUserInfo()
+10 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(387): CodeIgniter\Shield\Authentication\Authenticators\Session->getSessionUserKey('id')
+11 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(371): CodeIgniter\Shield\Authentication\Authenticators\Session->checkUserState()
+12 APPPATH\ThirdParty\shield\src\Auth.php(189): CodeIgniter\Shield\Authentication\Authenticators\Session->loggedIn()
+13 APPPATH\ThirdParty\shield\src\Collectors\Auth.php(76): CodeIgniter\Shield\Auth->__call('loggedIn', [])
+14 SYSTEMPATH\Debug\Toolbar\Collectors\BaseCollector.php(228): CodeIgniter\Shield\Collectors\Auth->display()
+15 SYSTEMPATH\Debug\Toolbar.php(95): CodeIgniter\Debug\Toolbar\Collectors\BaseCollector->getAsArray()
+16 SYSTEMPATH\Debug\Toolbar.php(391): CodeIgniter\Debug\Toolbar->run(1766041525.532481, 0.0355, Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response))
+17 SYSTEMPATH\Filters\DebugToolbar.php(44): CodeIgniter\Debug\Toolbar->prepare(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response))
+18 SYSTEMPATH\Filters\Filters.php(278): CodeIgniter\Filters\DebugToolbar->after(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), null)
+19 SYSTEMPATH\Filters\Filters.php(364): CodeIgniter\Filters\Filters->runAfter([...])
+20 SYSTEMPATH\CodeIgniter.php(407): CodeIgniter\Filters\Filters->runRequired('after')
+21 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->runRequiredAfterFilters(Object(CodeIgniter\Filters\Filters))
+22 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+23 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+24 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+25 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 07:05:25 --> [Caused by] mysqli_sql_exception: Table 'lab_passport_cursor.my_settings' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `my_settings`
+WHERE `context` IS NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `my_settings`
+WHERE `context` IS NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `my_settings`
+WHERE `context` IS NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `my_settings`
+WHERE `context` IS NULL', [], false)
+ 5 APPPATH\ThirdParty\settings\src\Handlers\DatabaseHandler.php(218): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\ThirdParty\settings\src\Handlers\DatabaseHandler.php(54): CodeIgniter\Settings\Handlers\DatabaseHandler->hydrate(null)
+ 7 APPPATH\ThirdParty\settings\src\Settings.php(60): CodeIgniter\Settings\Handlers\DatabaseHandler->has('Config\\Auth', 'sessionConfig', null)
+ 8 APPPATH\ThirdParty\settings\src\Helpers\setting_helper.php(25): CodeIgniter\Settings\Settings->get('Auth.sessionConfig')
+ 9 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(682): setting('Auth.sessionConfig')
+10 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(700): CodeIgniter\Shield\Authentication\Authenticators\Session->getSessionUserInfo()
+11 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(387): CodeIgniter\Shield\Authentication\Authenticators\Session->getSessionUserKey('id')
+12 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(371): CodeIgniter\Shield\Authentication\Authenticators\Session->checkUserState()
+13 APPPATH\ThirdParty\shield\src\Auth.php(189): CodeIgniter\Shield\Authentication\Authenticators\Session->loggedIn()
+14 APPPATH\ThirdParty\shield\src\Collectors\Auth.php(76): CodeIgniter\Shield\Auth->__call('loggedIn', [])
+15 SYSTEMPATH\Debug\Toolbar\Collectors\BaseCollector.php(228): CodeIgniter\Shield\Collectors\Auth->display()
+16 SYSTEMPATH\Debug\Toolbar.php(95): CodeIgniter\Debug\Toolbar\Collectors\BaseCollector->getAsArray()
+17 SYSTEMPATH\Debug\Toolbar.php(391): CodeIgniter\Debug\Toolbar->run(1766041525.532481, 0.0355, Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response))
+18 SYSTEMPATH\Filters\DebugToolbar.php(44): CodeIgniter\Debug\Toolbar->prepare(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response))
+19 SYSTEMPATH\Filters\Filters.php(278): CodeIgniter\Filters\DebugToolbar->after(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), null)
+20 SYSTEMPATH\Filters\Filters.php(364): CodeIgniter\Filters\Filters->runAfter([...])
+21 SYSTEMPATH\CodeIgniter.php(407): CodeIgniter\Filters\Filters->runRequired('after')
+22 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->runRequiredAfterFilters(Object(CodeIgniter\Filters\Filters))
+23 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+24 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+25 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+26 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 07:10:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:11:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:11:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:12:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:12:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:12:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:12:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:12:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:12:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:13:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:13:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:13:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:13:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:15:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:15:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:26:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:26:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:26:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:26:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:26:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:26:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:26:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:26:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:26:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:27:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:27:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:27:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:27:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:28:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:28:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:28:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:28:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:28:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:28:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:28:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:53:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:54:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:54:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:57:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:57:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:57:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:57:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 07:57:56 --> CodeIgniter\Shield\Exceptions\InvalidArgumentException: Invalid credentials passed to recordLoginAttempt.
+[Method: POST, Route: login]
+in APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php on line 286.
+ 1 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(139): CodeIgniter\Shield\Authentication\Authenticators\Session->recordLoginAttempt([...], false, '::1', 'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.97 Safari/537.36 Core/1.116.567.400 QQBrowser/19.7.6764.400')
+ 2 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(71): CodeIgniter\Shield\Authentication\Authenticators\Session->attempt([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginAction()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 07:58:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:59:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:59:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:59:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:59:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 07:59:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 08:00:02 --> CodeIgniter\Shield\Exceptions\InvalidArgumentException: Invalid credentials passed to recordLoginAttempt.
+[Method: POST, Route: login]
+in APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php on line 286.
+ 1 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(139): CodeIgniter\Shield\Authentication\Authenticators\Session->recordLoginAttempt([...], false, '::1', 'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.97 Safari/537.36 Core/1.116.567.400 QQBrowser/19.7.6764.400')
+ 2 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(71): CodeIgniter\Shield\Authentication\Authenticators\Session->attempt([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginAction()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 08:00:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 08:00:13 --> CodeIgniter\Shield\Exceptions\InvalidArgumentException: Invalid credentials passed to recordLoginAttempt.
+[Method: POST, Route: login]
+in APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php on line 286.
+ 1 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(139): CodeIgniter\Shield\Authentication\Authenticators\Session->recordLoginAttempt([...], false, '::1', 'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.97 Safari/537.36 Core/1.116.567.400 QQBrowser/19.7.6764.400')
+ 2 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(71): CodeIgniter\Shield\Authentication\Authenticators\Session->attempt([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginAction()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 08:01:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:01:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:01:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:01:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:01:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:01:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 08:05:39 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', 'test_secret_key')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:08:45 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', 'test_secret_key')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:09:23 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', 'test_secret_key')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:09:51 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', 'test_secret_key')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:10:38 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', 'test_secret_key')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:10:41 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', 'test_secret_key')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:11:21 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', 'test_secret_key')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:11:44 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', 'test_secret_key')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:12:29 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', 'test_secret_key')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 08:16:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:18:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:18:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 08:20:02 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', 'test_secret_key')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 08:22:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 08:25:39 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(10): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:25:53 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(26): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-12-18 08:26:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 08:26:28 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(26): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-12-18 08:27:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 08:27:53 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:28:05 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(28): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:28:08 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(28): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:28:09 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(28): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:28:23 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:29:11 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:29:24 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:38:11 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', '4440c18050f8dad851acc9d524b8794a569d26ec94fdf34a9581859c01c1861c')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:38:38 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', 'hex2bin:4440c18050f8dad851acc9d524b8794a569d26ec94fdf34a9581859c01c1861c')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:38:53 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', 'hex2bin:4440c18050f8dad851acc9d524b8794a569d26ec94fdf34a9581859c01c1861c')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:39:14 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', '4440c18050f8dad851acc9d524b8794a569d26ec94fdf34a9581859c01c1861c')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:39:49 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:39:54 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:39:59 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:40:00 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:40:04 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:40:06 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:40:08 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:40:10 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-18 08:43:36 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', '4440c18050f8dad851acc9d524b8794a569d26ec94fdf34a9581859c01c1861c')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:48:11 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', '4440c18050f8dad851acc9d524b8794a569d26ec94fdf34a9581859c01c1861c')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 08:57:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:57:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:57:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:57:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:57:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:57:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:58:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:58:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 08:58:26 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', '4440c18050f8dad851acc9d524b8794a569d26ec94fdf34a9581859c01c1861c')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:59:38 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', '4440c18050f8dad851acc9d524b8794a569d26ec94fdf34a9581859c01c1861c')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 08:59:59 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', '4440c18050f8dad851acc9d524b8794a569d26ec94fdf34a9581859c01c1861c')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 09:01:39 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Models\ApplicationModel.php(72): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\BaseModel.php(1691): App\Models\ApplicationModel->decryptAppSecret([...])
+ 6 SYSTEMPATH\BaseModel.php(721): CodeIgniter\BaseModel->trigger('afterFind', [...])
+ 7 APPPATH\Models\ApplicationModel.php(89): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', '4440c18050f8dad851acc9d524b8794a')
+ 9 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+11 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 09:13:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:13:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 09:13:32 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Encrypter needs a starter key.
+[Method: GET, Route: /]
+in SYSTEMPATH\Encryption\Encryption.php on line 133.
+ 1 SYSTEMPATH\Encryption\Encryption.php(133): CodeIgniter\Encryption\Exceptions\EncryptionException::forNeedsStarterKey()
+ 2 SYSTEMPATH\Config\Services.php(256): CodeIgniter\Encryption\Encryption->initialize(Object(Config\Encryption))
+ 3 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::encrypter()
+ 4 APPPATH\Controllers\Home.php(27): CodeIgniter\Config\BaseService::__callStatic('encrypter', [])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-12-18 09:16:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:17:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:18:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:18:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:19:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:19:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:19:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:20:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:20:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:20:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:22:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:25:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:29:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 09:31:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 09:33:04 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Decrypting: authentication failed.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Handlers\OpenSSLHandler.php on line 141.
+ 1 SYSTEMPATH\Encryption\Handlers\OpenSSLHandler.php(141): CodeIgniter\Encryption\Exceptions\EncryptionException::forAuthenticationFailed()
+ 2 APPPATH\Models\ApplicationModel.php(96): CodeIgniter\Encryption\Handlers\OpenSSLHandler->decrypt('')
+ 3 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', '4440c18050f8dad851acc9d524b8794a569d26ec94fdf34a9581859c01c1861c')
+ 4 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 5 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+ 6 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 09:33:58 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Decrypting: authentication failed.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Handlers\OpenSSLHandler.php on line 141.
+ 1 SYSTEMPATH\Encryption\Handlers\OpenSSLHandler.php(141): CodeIgniter\Encryption\Exceptions\EncryptionException::forAuthenticationFailed()
+ 2 APPPATH\Models\ApplicationModel.php(98): CodeIgniter\Encryption\Handlers\OpenSSLHandler->decrypt('')
+ 3 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', '4440c18050f8dad851acc9d524b8794a569d26ec94fdf34a9581859c01c1861c')
+ 4 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 5 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+ 6 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 09:34:08 --> CodeIgniter\Encryption\Exceptions\EncryptionException: Decrypting: authentication failed.
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\Encryption\Handlers\OpenSSLHandler.php on line 141.
+ 1 SYSTEMPATH\Encryption\Handlers\OpenSSLHandler.php(141): CodeIgniter\Encryption\Exceptions\EncryptionException::forAuthenticationFailed()
+ 2 APPPATH\Models\ApplicationModel.php(98): CodeIgniter\Encryption\Handlers\OpenSSLHandler->decrypt('')
+ 3 APPPATH\Filters\AppAuthFilter.php(34): App\Models\ApplicationModel->verifyApplication('test_app_001', '4440c18050f8dad851acc9d524b8794a569d26ec94fdf34a9581859c01c1861c')
+ 4 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 5 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+ 6 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 09:37:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 09:56:31 --> Error: Call to undefined method App\Controllers\Api\SsoApiController::respond()
+[Method: POST, Route: api/sso/verify]
+in APPPATH\Controllers\Api\SsoApiController.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\SsoApiController->verify()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\SsoApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 09:56:50 --> Error: Call to undefined method App\Controllers\Api\SsoApiController::respond()
+[Method: POST, Route: api/sso/verify]
+in APPPATH\Controllers\Api\SsoApiController.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\SsoApiController->verify()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\SsoApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 09:57:03 --> Error: Call to undefined method App\Controllers\Api\SsoApiController::respond()
+[Method: POST, Route: api/sso/verify]
+in APPPATH\Controllers\Api\SsoApiController.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\SsoApiController->verify()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\SsoApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 09:57:27 --> Error: Call to undefined method App\Controllers\Api\SsoApiController::respond()
+[Method: POST, Route: api/sso/verify]
+in APPPATH\Controllers\Api\SsoApiController.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\SsoApiController->verify()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\SsoApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 10:03:27 --> Error: Call to undefined method App\Controllers\Api\SsoApiController::respond()
+[Method: POST, Route: api/sso/verify]
+in APPPATH\Controllers\Api\SsoApiController.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\SsoApiController->verify()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\SsoApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 10:07:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:07:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:07:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:07:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:07:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:07:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:07:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:42:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:42:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:43:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:43:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:43:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 10:47:21 --> ErrorException: Undefined variable $user
+[Method: GET, Route: /]
+in APPPATH\Views\welcome_center.php on line 236.
+ 1 APPPATH\Views\welcome_center.php(236): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $user', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\welcome_center.php', 236)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\welcome_center.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('welcome_center', [], true)
+ 5 APPPATH\Controllers\Home.php(31): view('welcome_center')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-12-18 11:07:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:07:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:07:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:07:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:07:58 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(45): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:08:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:08:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:08:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:08:12 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(45): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:08:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:08:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:08:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:08:22 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(45): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:10:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:10:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:10:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:10:53 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(45): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:10:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:24:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:24:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:24:35 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(45): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:26:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:26:14 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(45): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:26:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:26:17 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(45): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:26:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:26:50 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(45): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:27:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:27:03 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(45): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:27:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:27:04 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(45): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): CodeIgniter\Shield\Controllers\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(CodeIgniter\Shield\Controllers\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:27:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:27:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:27:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:27:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:30:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:42:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:43:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:46:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:47:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:47:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:47:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:47:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:47:36 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\Controllers\Auth\LoginController.php(39): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:47:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:47:39 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\Controllers\Auth\LoginController.php(39): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:48:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:48:53 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\Controllers\Auth\LoginController.php(39): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:48:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:48:55 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\Controllers\Auth\LoginController.php(39): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:49:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:49:27 --> ErrorException: Error was thrown in D:\repos\fanqulab\passport_cursor\usercenter\app\Views\auth\login.php on line 1 while executing Kint\Parser\ClassStringsPlugin->parseComplete. Error message: Call to undefined method CodeIgniter\Autoloader\Autoloader::extend()
+[Method: GET, Route: login]
+in SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php on line 585.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(512, 'Error was thrown in D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php on line 1 while executing Kint\\Parser\\ClassStringsPlugin->parseComplete. Error message: Call to undefined method CodeIgniter\\Autoloader\\Autoloader::extend()', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\system\\ThirdParty\\Kint\\Parser\\Parser.php', 585)
+ 2 SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php(585): trigger_error('Error was thrown in D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php on line 1 while executing Kint\\Parser\\ClassStringsPlugin->parseComplete. Error message: Call to undefined method CodeIgniter\\Autoloader\\Autoloader::extend()', 512)
+ 3 SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php(260): Kint\Parser\Parser->applyPluginsComplete('\\App\\Views\\auth\\login', Object(Kint\Value\StringValue), 2)
+ 4 SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php(162): Kint\Parser\Parser->parseString('\\App\\Views\\auth\\login', Object(Kint\Value\Context\BaseContext))
+ 5 SYSTEMPATH\ThirdParty\Kint\Kint.php(283): Kint\Parser\Parser->parse('\\App\\Views\\auth\\login', Object(Kint\Value\Context\BaseContext))
+ 6 SYSTEMPATH\ThirdParty\Kint\Kint.php(258): Kint\Kint->dumpVar('\\App\\Views\\auth\\login', Object(Kint\Value\Context\BaseContext))
+ 7 SYSTEMPATH\ThirdParty\Kint\Kint.php(562): Kint\Kint->dumpAll([...], [...])
+ 8 SYSTEMPATH\Helpers\kint_helper.php(31): Kint\Kint::dump('\\App\\Views\\auth\\login')
+ 9 APPPATH\Controllers\Auth\LoginController.php(39): dd('\\App\\Views\\auth\\login')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginView()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:49:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:49:28 --> ErrorException: Error was thrown in D:\repos\fanqulab\passport_cursor\usercenter\app\Views\auth\login.php on line 1 while executing Kint\Parser\ClassStringsPlugin->parseComplete. Error message: Call to undefined method CodeIgniter\Autoloader\Autoloader::extend()
+[Method: GET, Route: login]
+in SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php on line 585.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(512, 'Error was thrown in D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php on line 1 while executing Kint\\Parser\\ClassStringsPlugin->parseComplete. Error message: Call to undefined method CodeIgniter\\Autoloader\\Autoloader::extend()', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\system\\ThirdParty\\Kint\\Parser\\Parser.php', 585)
+ 2 SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php(585): trigger_error('Error was thrown in D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php on line 1 while executing Kint\\Parser\\ClassStringsPlugin->parseComplete. Error message: Call to undefined method CodeIgniter\\Autoloader\\Autoloader::extend()', 512)
+ 3 SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php(260): Kint\Parser\Parser->applyPluginsComplete('\\App\\Views\\auth\\login', Object(Kint\Value\StringValue), 2)
+ 4 SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php(162): Kint\Parser\Parser->parseString('\\App\\Views\\auth\\login', Object(Kint\Value\Context\BaseContext))
+ 5 SYSTEMPATH\ThirdParty\Kint\Kint.php(283): Kint\Parser\Parser->parse('\\App\\Views\\auth\\login', Object(Kint\Value\Context\BaseContext))
+ 6 SYSTEMPATH\ThirdParty\Kint\Kint.php(258): Kint\Kint->dumpVar('\\App\\Views\\auth\\login', Object(Kint\Value\Context\BaseContext))
+ 7 SYSTEMPATH\ThirdParty\Kint\Kint.php(562): Kint\Kint->dumpAll([...], [...])
+ 8 SYSTEMPATH\Helpers\kint_helper.php(31): Kint\Kint::dump('\\App\\Views\\auth\\login')
+ 9 APPPATH\Controllers\Auth\LoginController.php(39): dd('\\App\\Views\\auth\\login')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginView()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:49:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:49:29 --> ErrorException: Error was thrown in D:\repos\fanqulab\passport_cursor\usercenter\app\Views\auth\login.php on line 1 while executing Kint\Parser\ClassStringsPlugin->parseComplete. Error message: Call to undefined method CodeIgniter\Autoloader\Autoloader::extend()
+[Method: GET, Route: login]
+in SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php on line 585.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(512, 'Error was thrown in D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php on line 1 while executing Kint\\Parser\\ClassStringsPlugin->parseComplete. Error message: Call to undefined method CodeIgniter\\Autoloader\\Autoloader::extend()', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\system\\ThirdParty\\Kint\\Parser\\Parser.php', 585)
+ 2 SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php(585): trigger_error('Error was thrown in D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php on line 1 while executing Kint\\Parser\\ClassStringsPlugin->parseComplete. Error message: Call to undefined method CodeIgniter\\Autoloader\\Autoloader::extend()', 512)
+ 3 SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php(260): Kint\Parser\Parser->applyPluginsComplete('\\App\\Views\\auth\\login', Object(Kint\Value\StringValue), 2)
+ 4 SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php(162): Kint\Parser\Parser->parseString('\\App\\Views\\auth\\login', Object(Kint\Value\Context\BaseContext))
+ 5 SYSTEMPATH\ThirdParty\Kint\Kint.php(283): Kint\Parser\Parser->parse('\\App\\Views\\auth\\login', Object(Kint\Value\Context\BaseContext))
+ 6 SYSTEMPATH\ThirdParty\Kint\Kint.php(258): Kint\Kint->dumpVar('\\App\\Views\\auth\\login', Object(Kint\Value\Context\BaseContext))
+ 7 SYSTEMPATH\ThirdParty\Kint\Kint.php(562): Kint\Kint->dumpAll([...], [...])
+ 8 SYSTEMPATH\Helpers\kint_helper.php(31): Kint\Kint::dump('\\App\\Views\\auth\\login')
+ 9 APPPATH\Controllers\Auth\LoginController.php(39): dd('\\App\\Views\\auth\\login')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginView()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:50:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:50:09 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\Controllers\Auth\LoginController.php(40): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:50:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:50:11 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\Controllers\Auth\LoginController.php(40): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+CRITICAL - 2025-12-18 11:50:21 --> ErrorException: Error was thrown in D:\repos\fanqulab\passport_cursor\usercenter\app\Views\auth\login.php on line 1 while executing Kint\Parser\ClassStringsPlugin->parseComplete. Error message: Call to undefined method CodeIgniter\Autoloader\Autoloader::extend()
+[Method: GET, Route: login]
+in SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php on line 585.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(512, 'Error was thrown in D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php on line 1 while executing Kint\\Parser\\ClassStringsPlugin->parseComplete. Error message: Call to undefined method CodeIgniter\\Autoloader\\Autoloader::extend()', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\system\\ThirdParty\\Kint\\Parser\\Parser.php', 585)
+ 2 SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php(585): trigger_error('Error was thrown in D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php on line 1 while executing Kint\\Parser\\ClassStringsPlugin->parseComplete. Error message: Call to undefined method CodeIgniter\\Autoloader\\Autoloader::extend()', 512)
+ 3 SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php(260): Kint\Parser\Parser->applyPluginsComplete('\\App\\Views\\auth\\login', Object(Kint\Value\StringValue), 2)
+ 4 SYSTEMPATH\ThirdParty\Kint\Parser\Parser.php(162): Kint\Parser\Parser->parseString('\\App\\Views\\auth\\login', Object(Kint\Value\Context\BaseContext))
+ 5 SYSTEMPATH\ThirdParty\Kint\Kint.php(283): Kint\Parser\Parser->parse('\\App\\Views\\auth\\login', Object(Kint\Value\Context\BaseContext))
+ 6 SYSTEMPATH\ThirdParty\Kint\Kint.php(258): Kint\Kint->dumpVar('\\App\\Views\\auth\\login', Object(Kint\Value\Context\BaseContext))
+ 7 SYSTEMPATH\ThirdParty\Kint\Kint.php(562): Kint\Kint->dumpAll([...], [...])
+ 8 SYSTEMPATH\Helpers\kint_helper.php(31): Kint\Kint::dump('\\App\\Views\\auth\\login')
+ 9 APPPATH\Controllers\Auth\LoginController.php(25): dd('\\App\\Views\\auth\\login')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginView()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:51:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:51:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:51:14 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: login]
+in APPPATH\Views\auth\login.php on line 34.
+ 1 APPPATH\Views\auth\login.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Views\\auth\\login.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('\\App\\Views\\auth\\login', [], true)
+ 5 APPPATH\ThirdParty\shield\src\Traits\Viewable.php(25): view('\\App\\Views\\auth\\login', [], [])
+ 6 APPPATH\Controllers\Auth\LoginController.php(40): CodeIgniter\Shield\Controllers\LoginController->view('\\App\\Views\\auth\\login')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginView()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:51:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:53:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 11:54:03 --> ParseError: Unclosed '{' on line 25 does not match ')'
+[Method: GET, Route: login]
+in APPPATH\Controllers\Auth\LoginController.php on line 39.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Controllers\\Auth\\LoginController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Auth\\LoginController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Auth\\LoginController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Auth\\LoginController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 11:54:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:56:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:56:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:56:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:56:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:56:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:58:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:58:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 12:08:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 12:08:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 12:08:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 12:08:54 --> CodeIgniter\Database\Exceptions\DataException: There is no data to update.
+[Method: POST, Route: login]
+in SYSTEMPATH\BaseModel.php on line 1008.
+ 1 SYSTEMPATH\BaseModel.php(1008): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [])
+ 3 APPPATH\ThirdParty\shield\src\Models\UserModel.php(440): CodeIgniter\Model->update(2, [...])
+ 4 APPPATH\Controllers\Auth\LoginController.php(100): CodeIgniter\Shield\Models\UserModel->update(2, [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginAction()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 15:44:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:45:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:45:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:45:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:45:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:46:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:46:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:46:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:46:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:46:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:46:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:47:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:47:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:47:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:47:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:47:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:47:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 15:47:33 --> CodeIgniter\Shield\Exceptions\LogicException: "$user->id" is null. You should not use the incomplete User object.
+[Method: POST, Route: register]
+in APPPATH\ThirdParty\shield\src\Models\UserIdentityModel.php on line 99.
+ 1 APPPATH\ThirdParty\shield\src\Models\UserIdentityModel.php(417): CodeIgniter\Shield\Models\UserIdentityModel->checkUserId(Object(CodeIgniter\Shield\Entities\User))
+ 2 APPPATH\ThirdParty\shield\src\Entities\User.php(99): CodeIgniter\Shield\Models\UserIdentityModel->getIdentities(Object(CodeIgniter\Shield\Entities\User))
+ 3 APPPATH\ThirdParty\shield\src\Entities\User.php(113): CodeIgniter\Shield\Entities\User->populateIdentities()
+ 4 APPPATH\ThirdParty\shield\src\Entities\User.php(84): CodeIgniter\Shield\Entities\User->getIdentities('email_password')
+ 5 APPPATH\ThirdParty\shield\src\Entities\User.php(157): CodeIgniter\Shield\Entities\User->getIdentity('email_password')
+ 6 APPPATH\ThirdParty\shield\src\Entities\User.php(237): CodeIgniter\Shield\Entities\User->getEmailIdentity()
+ 7 SYSTEMPATH\Entity\Entity.php(492): CodeIgniter\Shield\Entities\User->getEmail()
+ 8 APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php(67): CodeIgniter\Entity\Entity->__get('email')
+ 9 APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php(36): CodeIgniter\Shield\Authentication\Passwords\NothingPersonalValidator->isNotPersonal('hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+10 APPPATH\ThirdParty\shield\src\Authentication\Passwords.php(123): CodeIgniter\Shield\Authentication\Passwords\NothingPersonalValidator->check('hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+11 APPPATH\ThirdParty\shield\src\Authentication\Passwords\ValidationRules.php(55): CodeIgniter\Shield\Authentication\Passwords->check('Hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+12 SYSTEMPATH\Validation\Validation.php(336): CodeIgniter\Shield\Authentication\Passwords\ValidationRules->strong_password('Hhh5826541', '', [...], null, 'password')
+13 SYSTEMPATH\Validation\Validation.php(201): CodeIgniter\Validation\Validation->processRules('password', 'Auth.password', 'Hhh5826541', [...], [...], 'password')
+14 SYSTEMPATH\Controller.php(153): CodeIgniter\Validation\Validation->run([...], null, null)
+15 APPPATH\ThirdParty\shield\src\Controllers\RegisterController.php(100): CodeIgniter\Controller->validateData([...], [...], [], null)
+16 APPPATH\Controllers\Auth\RegisterController.php(53): CodeIgniter\Shield\Controllers\RegisterController->registerAction()
+17 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\RegisterController->registerAction()
+18 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\RegisterController))
+19 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+20 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+21 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+22 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+23 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 15:52:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:52:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 15:52:48 --> CodeIgniter\Shield\Exceptions\LogicException: "$user->id" is null. You should not use the incomplete User object.
+[Method: POST, Route: register]
+in APPPATH\ThirdParty\shield\src\Models\UserIdentityModel.php on line 99.
+ 1 APPPATH\ThirdParty\shield\src\Models\UserIdentityModel.php(417): CodeIgniter\Shield\Models\UserIdentityModel->checkUserId(Object(CodeIgniter\Shield\Entities\User))
+ 2 APPPATH\ThirdParty\shield\src\Entities\User.php(99): CodeIgniter\Shield\Models\UserIdentityModel->getIdentities(Object(CodeIgniter\Shield\Entities\User))
+ 3 APPPATH\ThirdParty\shield\src\Entities\User.php(113): CodeIgniter\Shield\Entities\User->populateIdentities()
+ 4 APPPATH\ThirdParty\shield\src\Entities\User.php(84): CodeIgniter\Shield\Entities\User->getIdentities('email_password')
+ 5 APPPATH\ThirdParty\shield\src\Entities\User.php(157): CodeIgniter\Shield\Entities\User->getIdentity('email_password')
+ 6 APPPATH\ThirdParty\shield\src\Entities\User.php(237): CodeIgniter\Shield\Entities\User->getEmailIdentity()
+ 7 SYSTEMPATH\Entity\Entity.php(492): CodeIgniter\Shield\Entities\User->getEmail()
+ 8 APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php(67): CodeIgniter\Entity\Entity->__get('email')
+ 9 APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php(36): CodeIgniter\Shield\Authentication\Passwords\NothingPersonalValidator->isNotPersonal('hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+10 APPPATH\ThirdParty\shield\src\Authentication\Passwords.php(123): CodeIgniter\Shield\Authentication\Passwords\NothingPersonalValidator->check('hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+11 APPPATH\ThirdParty\shield\src\Authentication\Passwords\ValidationRules.php(55): CodeIgniter\Shield\Authentication\Passwords->check('Hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+12 SYSTEMPATH\Validation\Validation.php(336): CodeIgniter\Shield\Authentication\Passwords\ValidationRules->strong_password('Hhh5826541', '', [...], null, 'password')
+13 SYSTEMPATH\Validation\Validation.php(201): CodeIgniter\Validation\Validation->processRules('password', '密码', 'Hhh5826541', [...], [...], 'password')
+14 SYSTEMPATH\Controller.php(153): CodeIgniter\Validation\Validation->run([...], null, null)
+15 APPPATH\ThirdParty\shield\src\Controllers\RegisterController.php(100): CodeIgniter\Controller->validateData([...], [...], [], null)
+16 APPPATH\Controllers\Auth\RegisterController.php(53): CodeIgniter\Shield\Controllers\RegisterController->registerAction()
+17 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\RegisterController->registerAction()
+18 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\RegisterController))
+19 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+20 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+21 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+22 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+23 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 15:53:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:53:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:53:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:53:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:53:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:53:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:53:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:53:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:53:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 15:53:31 --> CodeIgniter\Shield\Exceptions\LogicException: "$user->id" is null. You should not use the incomplete User object.
+[Method: POST, Route: register]
+in APPPATH\ThirdParty\shield\src\Models\UserIdentityModel.php on line 99.
+ 1 APPPATH\ThirdParty\shield\src\Models\UserIdentityModel.php(417): CodeIgniter\Shield\Models\UserIdentityModel->checkUserId(Object(CodeIgniter\Shield\Entities\User))
+ 2 APPPATH\ThirdParty\shield\src\Entities\User.php(99): CodeIgniter\Shield\Models\UserIdentityModel->getIdentities(Object(CodeIgniter\Shield\Entities\User))
+ 3 APPPATH\ThirdParty\shield\src\Entities\User.php(113): CodeIgniter\Shield\Entities\User->populateIdentities()
+ 4 APPPATH\ThirdParty\shield\src\Entities\User.php(84): CodeIgniter\Shield\Entities\User->getIdentities('email_password')
+ 5 APPPATH\ThirdParty\shield\src\Entities\User.php(157): CodeIgniter\Shield\Entities\User->getIdentity('email_password')
+ 6 APPPATH\ThirdParty\shield\src\Entities\User.php(237): CodeIgniter\Shield\Entities\User->getEmailIdentity()
+ 7 SYSTEMPATH\Entity\Entity.php(492): CodeIgniter\Shield\Entities\User->getEmail()
+ 8 APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php(67): CodeIgniter\Entity\Entity->__get('email')
+ 9 APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php(36): CodeIgniter\Shield\Authentication\Passwords\NothingPersonalValidator->isNotPersonal('hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+10 APPPATH\ThirdParty\shield\src\Authentication\Passwords.php(123): CodeIgniter\Shield\Authentication\Passwords\NothingPersonalValidator->check('hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+11 APPPATH\ThirdParty\shield\src\Authentication\Passwords\ValidationRules.php(55): CodeIgniter\Shield\Authentication\Passwords->check('Hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+12 SYSTEMPATH\Validation\Validation.php(336): CodeIgniter\Shield\Authentication\Passwords\ValidationRules->strong_password('Hhh5826541', '', [...], null, 'password')
+13 SYSTEMPATH\Validation\Validation.php(201): CodeIgniter\Validation\Validation->processRules('password', '密码', 'Hhh5826541', [...], [...], 'password')
+14 SYSTEMPATH\Controller.php(153): CodeIgniter\Validation\Validation->run([...], null, null)
+15 APPPATH\ThirdParty\shield\src\Controllers\RegisterController.php(100): CodeIgniter\Controller->validateData([...], [...], [], null)
+16 APPPATH\Controllers\Auth\RegisterController.php(53): CodeIgniter\Shield\Controllers\RegisterController->registerAction()
+17 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\RegisterController->registerAction()
+18 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\RegisterController))
+19 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+20 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+21 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+22 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+23 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 16:04:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:04:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:04:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:04:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 16:04:48 --> CodeIgniter\Shield\Exceptions\LogicException: "$user->id" is null. You should not use the incomplete User object.
+[Method: POST, Route: register]
+in APPPATH\ThirdParty\shield\src\Models\UserIdentityModel.php on line 99.
+ 1 APPPATH\ThirdParty\shield\src\Models\UserIdentityModel.php(417): CodeIgniter\Shield\Models\UserIdentityModel->checkUserId(Object(CodeIgniter\Shield\Entities\User))
+ 2 APPPATH\ThirdParty\shield\src\Entities\User.php(99): CodeIgniter\Shield\Models\UserIdentityModel->getIdentities(Object(CodeIgniter\Shield\Entities\User))
+ 3 APPPATH\ThirdParty\shield\src\Entities\User.php(113): CodeIgniter\Shield\Entities\User->populateIdentities()
+ 4 APPPATH\ThirdParty\shield\src\Entities\User.php(84): CodeIgniter\Shield\Entities\User->getIdentities('email_password')
+ 5 APPPATH\ThirdParty\shield\src\Entities\User.php(157): CodeIgniter\Shield\Entities\User->getIdentity('email_password')
+ 6 APPPATH\ThirdParty\shield\src\Entities\User.php(237): CodeIgniter\Shield\Entities\User->getEmailIdentity()
+ 7 SYSTEMPATH\Entity\Entity.php(492): CodeIgniter\Shield\Entities\User->getEmail()
+ 8 APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php(67): CodeIgniter\Entity\Entity->__get('email')
+ 9 APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php(36): CodeIgniter\Shield\Authentication\Passwords\NothingPersonalValidator->isNotPersonal('hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+10 APPPATH\ThirdParty\shield\src\Authentication\Passwords.php(123): CodeIgniter\Shield\Authentication\Passwords\NothingPersonalValidator->check('hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+11 APPPATH\ThirdParty\shield\src\Authentication\Passwords\ValidationRules.php(55): CodeIgniter\Shield\Authentication\Passwords->check('Hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+12 SYSTEMPATH\Validation\Validation.php(336): CodeIgniter\Shield\Authentication\Passwords\ValidationRules->strong_password('Hhh5826541', '', [...], null, 'password')
+13 SYSTEMPATH\Validation\Validation.php(201): CodeIgniter\Validation\Validation->processRules('password', '密码', 'Hhh5826541', [...], [...], 'password')
+14 SYSTEMPATH\Controller.php(153): CodeIgniter\Validation\Validation->run([...], null, null)
+15 APPPATH\ThirdParty\shield\src\Controllers\RegisterController.php(100): CodeIgniter\Controller->validateData([...], [...], [], null)
+16 APPPATH\Controllers\Auth\RegisterController.php(53): CodeIgniter\Shield\Controllers\RegisterController->registerAction()
+17 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\RegisterController->registerAction()
+18 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\RegisterController))
+19 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+20 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+21 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+22 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+23 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 16:14:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:14:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:14:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:14:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 16:14:41 --> CodeIgniter\Shield\Exceptions\LogicException: "$user->id" is null. You should not use the incomplete User object.
+[Method: POST, Route: register]
+in APPPATH\ThirdParty\shield\src\Models\UserIdentityModel.php on line 99.
+ 1 APPPATH\ThirdParty\shield\src\Models\UserIdentityModel.php(417): CodeIgniter\Shield\Models\UserIdentityModel->checkUserId(Object(CodeIgniter\Shield\Entities\User))
+ 2 APPPATH\ThirdParty\shield\src\Entities\User.php(99): CodeIgniter\Shield\Models\UserIdentityModel->getIdentities(Object(CodeIgniter\Shield\Entities\User))
+ 3 APPPATH\ThirdParty\shield\src\Entities\User.php(113): CodeIgniter\Shield\Entities\User->populateIdentities()
+ 4 APPPATH\ThirdParty\shield\src\Entities\User.php(84): CodeIgniter\Shield\Entities\User->getIdentities('email_password')
+ 5 APPPATH\ThirdParty\shield\src\Entities\User.php(157): CodeIgniter\Shield\Entities\User->getIdentity('email_password')
+ 6 APPPATH\ThirdParty\shield\src\Entities\User.php(237): CodeIgniter\Shield\Entities\User->getEmailIdentity()
+ 7 SYSTEMPATH\Entity\Entity.php(492): CodeIgniter\Shield\Entities\User->getEmail()
+ 8 APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php(67): CodeIgniter\Entity\Entity->__get('email')
+ 9 APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php(36): CodeIgniter\Shield\Authentication\Passwords\NothingPersonalValidator->isNotPersonal('hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+10 APPPATH\ThirdParty\shield\src\Authentication\Passwords.php(123): CodeIgniter\Shield\Authentication\Passwords\NothingPersonalValidator->check('hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+11 APPPATH\ThirdParty\shield\src\Authentication\Passwords\ValidationRules.php(55): CodeIgniter\Shield\Authentication\Passwords->check('Hhh5826541', Object(CodeIgniter\Shield\Entities\User))
+12 SYSTEMPATH\Validation\Validation.php(336): CodeIgniter\Shield\Authentication\Passwords\ValidationRules->strong_password('Hhh5826541', '', [...], null, 'password')
+13 SYSTEMPATH\Validation\Validation.php(201): CodeIgniter\Validation\Validation->processRules('password', '密码', 'Hhh5826541', [...], [...], 'password')
+14 SYSTEMPATH\Controller.php(153): CodeIgniter\Validation\Validation->run([...], null, null)
+15 APPPATH\ThirdParty\shield\src\Controllers\RegisterController.php(100): CodeIgniter\Controller->validateData([...], [...], [], null)
+16 APPPATH\Controllers\Auth\RegisterController.php(53): CodeIgniter\Shield\Controllers\RegisterController->registerAction()
+17 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\RegisterController->registerAction()
+18 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\RegisterController))
+19 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+20 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+21 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+22 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+23 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 16:18:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:18:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:18:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 16:18:35 --> TypeError: strtolower(): Argument #1 ($string) must be of type string, null given
+[Method: POST, Route: register]
+in APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php on line 67.
+ 1 APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php(67): strtolower(null)
+ 2 APPPATH\ThirdParty\shield\src\Authentication\Passwords\NothingPersonalValidator.php(36): CodeIgniter\Shield\Authentication\Passwords\NothingPersonalValidator->isNotPersonal('hhh5826541', Object(App\Entities\User))
+ 3 APPPATH\ThirdParty\shield\src\Authentication\Passwords.php(123): CodeIgniter\Shield\Authentication\Passwords\NothingPersonalValidator->check('hhh5826541', Object(App\Entities\User))
+ 4 APPPATH\ThirdParty\shield\src\Authentication\Passwords\ValidationRules.php(55): CodeIgniter\Shield\Authentication\Passwords->check('Hhh5826541', Object(App\Entities\User))
+ 5 SYSTEMPATH\Validation\Validation.php(336): CodeIgniter\Shield\Authentication\Passwords\ValidationRules->strong_password('Hhh5826541', '', [...], null, 'password')
+ 6 SYSTEMPATH\Validation\Validation.php(201): CodeIgniter\Validation\Validation->processRules('password', '密码', 'Hhh5826541', [...], [...], 'password')
+ 7 SYSTEMPATH\Controller.php(153): CodeIgniter\Validation\Validation->run([...], null, null)
+ 8 APPPATH\ThirdParty\shield\src\Controllers\RegisterController.php(100): CodeIgniter\Controller->validateData([...], [...], [], null)
+ 9 APPPATH\Controllers\Auth\RegisterController.php(53): CodeIgniter\Shield\Controllers\RegisterController->registerAction()
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\RegisterController->registerAction()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\RegisterController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 16:24:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:24:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:24:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 16:24:20 --> ErrorException: Undefined property: App\Entities\User::$email
+[Method: POST, Route: register]
+in APPPATH\Entities\User.php on line 35.
+ 1 APPPATH\Entities\User.php(35): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Entities\\User::$email', 'D:\\repos\\fanqulab\\passport_cursor\\usercenter\\app\\Entities\\User.php', 35)
+ 2 SYSTEMPATH\Entity\Entity.php(492): App\Entities\User->getEmail()
+ 3 APPPATH\Models\UserModel.php(61): CodeIgniter\Entity\Entity->__get('email')
+ 4 SYSTEMPATH\BaseModel.php(1691): App\Models\UserModel->saveEmailIdentity([...])
+ 5 SYSTEMPATH\BaseModel.php(848): CodeIgniter\BaseModel->trigger('afterInsert', [...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], false)
+ 7 APPPATH\ThirdParty\shield\src\Models\UserModel.php(415): CodeIgniter\Model->insert(Object(App\Entities\User), false)
+ 8 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Shield\Models\UserModel->insert(Object(App\Entities\User), false)
+ 9 APPPATH\ThirdParty\shield\src\Models\UserModel.php(477): CodeIgniter\BaseModel->save(Object(App\Entities\User))
+10 APPPATH\ThirdParty\shield\src\Controllers\RegisterController.php(114): CodeIgniter\Shield\Models\UserModel->save(Object(App\Entities\User))
+11 APPPATH\Controllers\Auth\RegisterController.php(53): CodeIgniter\Shield\Controllers\RegisterController->registerAction()
+12 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\RegisterController->registerAction()
+13 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\RegisterController))
+14 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+15 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+17 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+18 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 16:26:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:26:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:26:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:26:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:27:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 16:28:07 --> TypeError: CodeIgniter\Shield\Authentication\Passwords::verify(): Argument #2 ($hash) must be of type string, null given, called in D:\repos\fanqulab\passport_cursor\usercenter\app\ThirdParty\shield\src\Authentication\Authenticators\Session.php on line 344
+[Method: POST, Route: login]
+in APPPATH\ThirdParty\shield\src\Authentication\Passwords.php on line 85.
+ 1 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(344): CodeIgniter\Shield\Authentication\Passwords->verify('Hhh5826541', null)
+ 2 APPPATH\ThirdParty\shield\src\Authentication\Authenticators\Session.php(134): CodeIgniter\Shield\Authentication\Authenticators\Session->check([...])
+ 3 APPPATH\ThirdParty\shield\src\Controllers\LoginController.php(71): CodeIgniter\Shield\Authentication\Authenticators\Session->attempt([...])
+ 4 APPPATH\Controllers\Auth\LoginController.php(80): CodeIgniter\Shield\Controllers\LoginController->loginAction()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth\LoginController->loginAction()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth\LoginController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\repos\\fanqulab\\passport_cursor\\usercenter\\public\\index.php')
+DEBUG - 2025-12-18 16:28:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:28:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:28:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:28:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:28:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:29:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:29:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:29:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:29:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:29:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:30:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:30:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:30:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:30:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:30:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:31:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:34:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:10:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:10:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:21:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:23:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:23:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:23:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:23:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:26:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:26:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

@@ -1,0 +1,39 @@
+DEBUG - 2025-12-23 17:08:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 17:08:06 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-23 17:08:06 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-23 17:08:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 17:08:38 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-23 17:08:38 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-23 17:17:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 17:17:39 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-23 17:17:39 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-23 17:28:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-23 17:28:41 --> SSO验证异常: 22 : The requested URL returned error: 500
+ERROR - 2025-12-23 17:28:41 --> SSO验证堆栈: #0 D:\repos\fanqulab\passport_cursor\demo\sso_site2\system\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 D:\repos\fanqulab\passport_cursor\demo\sso_site2\system\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 D:\repos\fanqulab\passport_cursor\demo\sso_site2\system\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://usercent...')
+#3 D:\repos\fanqulab\passport_cursor\demo\sso_site2\system\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://usercent...', Array)
+#4 D:\repos\fanqulab\passport_cursor\demo\sso_site2\app\Libraries\UserCenterClient.php(70): CodeIgniter\HTTP\CURLRequest->post('http://usercent...', Array)
+#5 D:\repos\fanqulab\passport_cursor\demo\sso_site2\app\Controllers\Home.php(33): App\Libraries\UserCenterClient->verifyLogin(NULL)
+#6 D:\repos\fanqulab\passport_cursor\demo\sso_site2\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#7 D:\repos\fanqulab\passport_cursor\demo\sso_site2\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 D:\repos\fanqulab\passport_cursor\demo\sso_site2\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\repos\fanqulab\passport_cursor\demo\sso_site2\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 D:\repos\fanqulab\passport_cursor\demo\sso_site2\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\repos\fanqulab\passport_cursor\demo\sso_site2\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}

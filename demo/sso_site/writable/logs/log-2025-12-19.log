@@ -1,0 +1,460 @@
+DEBUG - 2025-12-19 18:15:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:15:07 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:08:44",
+    "time_since_last_activity": 382,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:15:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:15:11 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-19 18:15:11 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-19 18:15:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:15:44 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:15:42",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:15:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:15:47 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:15:43",
+    "time_since_last_activity": 3,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:15:48 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:15:46",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:16:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:16:08 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:15:47",
+    "time_since_last_activity": 20,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:16:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:16:12 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-19 18:16:12 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-19 18:16:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:16:37 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:16:34",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:16:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:16:40 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:16:36",
+    "time_since_last_activity": 3,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:16:41 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:16:39",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:35:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:35:02 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:19:51",
+    "time_since_last_activity": 910,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:35:03 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:35:01",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:35:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:35:24 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:35:03",
+    "time_since_last_activity": 20,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:35:26 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:35:23",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:35:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:35:47 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:35:25",
+    "time_since_last_activity": 21,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:35:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:35:51 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-19 18:35:51 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-19 18:49:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:49:45 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-19 18:49:45 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-19 18:51:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:51:02 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:51:00",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:51:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:51:05 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:51:02",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:51:06 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:51:04",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:51:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:51:21 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:51:06",
+    "time_since_last_activity": 14,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:51:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:51:24 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-19 18:51:24 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-19 18:52:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:52:09 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:52:06",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:52:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:52:11 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:52:08",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:52:12 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:52:10",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:53:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:53:38 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:52:12",
+    "time_since_last_activity": 85,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:53:39 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:53:37",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:53:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:53:46 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:53:38",
+    "time_since_last_activity": 7,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:53:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:53:50 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-19 18:53:50 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-19 18:54:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:54:16 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:54:13",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:54:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:54:18 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:54:15",
+    "time_since_last_activity": 3,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:54:20 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:54:18",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:54:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:54:33 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:54:19",
+    "time_since_last_activity": 13,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:54:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:54:37 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-19 18:54:37 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-19 18:55:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:55:06 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:55:03",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:55:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:55:08 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:55:05",
+    "time_since_last_activity": 3,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:55:10 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-19 18:55:08",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-19 18:55:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 18:55:28 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-19 18:55:21",
+    "last_activity": "2025-12-19 18:55:09",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-19 18:55:28 --> SSO验证失败: 登录状态已失效，请重新登录
+DEBUG - 2025-12-19 18:55:30 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-19 18:55:21",
+    "last_activity": "2025-12-19 18:55:09",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-19 18:55:30 --> SSO验证失败: 登录状态已失效，请重新登录

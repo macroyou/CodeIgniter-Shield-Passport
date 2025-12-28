@@ -1,0 +1,110 @@
+DEBUG - 2025-12-19 00:23:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 00:23:00 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-19 00:23:00 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-19 00:23:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 00:23:10 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-19 00:23:10 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-19 00:23:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 00:23:19 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-19 00:23:19 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-19 00:31:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 00:31:15 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-19 00:31:15 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-19 00:54:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 00:54:50 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-19 00:54:50 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-19 01:06:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-19 01:06:30 --> SSO验证异常: 7 : Failed to connect to localhost port 8080: Connection refused
+ERROR - 2025-12-19 01:06:30 --> SSO验证堆栈: #0 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('7', 'Failed to conne...')
+#1 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://localhos...')
+#3 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://localhos...', Array)
+#4 D:\repos\fanqulab\passport_cursor\demo\sso_site1\app\Libraries\UserCenterClient.php(50): CodeIgniter\HTTP\CURLRequest->post('http://localhos...', Array)
+#5 D:\repos\fanqulab\passport_cursor\demo\sso_site1\app\Controllers\Home.php(21): App\Libraries\UserCenterClient->verifyLogin(NULL)
+#6 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#7 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\repos\fanqulab\passport_cursor\demo\sso_site1\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+DEBUG - 2025-12-19 17:31:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-19 17:31:57 --> SSO验证异常: 7 : Failed to connect to localhost port 8080: Connection refused
+ERROR - 2025-12-19 17:31:57 --> SSO验证堆栈: #0 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('7', 'Failed to conne...')
+#1 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://localhos...')
+#3 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://localhos...', Array)
+#4 D:\repos\fanqulab\passport_cursor\demo\sso_site1\app\Libraries\UserCenterClient.php(70): CodeIgniter\HTTP\CURLRequest->post('http://localhos...', Array)
+#5 D:\repos\fanqulab\passport_cursor\demo\sso_site1\app\Controllers\Home.php(33): App\Libraries\UserCenterClient->verifyLogin(NULL)
+#6 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#7 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\repos\fanqulab\passport_cursor\demo\sso_site1\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+DEBUG - 2025-12-19 17:32:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-19 17:32:06 --> SSO验证异常: 7 : Failed to connect to localhost port 8080: Connection refused
+ERROR - 2025-12-19 17:32:06 --> SSO验证堆栈: #0 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('7', 'Failed to conne...')
+#1 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://localhos...')
+#3 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://localhos...', Array)
+#4 D:\repos\fanqulab\passport_cursor\demo\sso_site1\app\Libraries\UserCenterClient.php(70): CodeIgniter\HTTP\CURLRequest->post('http://localhos...', Array)
+#5 D:\repos\fanqulab\passport_cursor\demo\sso_site1\app\Controllers\Home.php(33): App\Libraries\UserCenterClient->verifyLogin(NULL)
+#6 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#7 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 D:\repos\fanqulab\passport_cursor\demo\sso_site1\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\repos\fanqulab\passport_cursor\demo\sso_site1\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}

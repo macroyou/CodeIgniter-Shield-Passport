@@ -1,0 +1,52 @@
+DEBUG - 2025-12-19 00:23:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 00:23:00 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-19 00:23:00 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-19 00:23:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 00:23:10 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-19 00:23:10 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-19 00:23:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 00:23:19 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-19 00:23:19 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-19 00:31:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-19 00:31:15 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-19 00:31:15 --> SSO验证失败: 登录状态已过期或无效

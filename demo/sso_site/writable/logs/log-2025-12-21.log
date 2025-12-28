@@ -1,0 +1,729 @@
+DEBUG - 2025-12-21 07:13:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 07:13:20 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 07:13:20 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 07:13:20 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 07:13:20 --> CheckLoginFilter：所有Cookie名称=["ci_session","my_session","sso_login_token"]
+DEBUG - 2025-12-21 07:13:20 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 07:13:20 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 07:13:21 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 07:13:11",
+    "time_since_last_activity": 10,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 07:13:21 --> CheckLoginFilter：Token验证成功，用户信息={"user_id":2,"username":"badapple0412"}
+DEBUG - 2025-12-21 07:13:21 --> CheckLoginFilter：登录状态已同步到业务网站，用户ID=2
+DEBUG - 2025-12-21 07:13:23 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 07:13:21",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 07:14:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 07:14:23 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 07:14:11",
+    "last_activity": "2025-12-21 07:13:22",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 07:14:23 --> SSO验证失败: 登录状态已失效，请重新登录
+DEBUG - 2025-12-21 07:14:23 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 07:14:23 --> CheckLoginFilter：业务网站已有登录状态，跳过检查
+DEBUG - 2025-12-21 07:14:24 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 07:14:11",
+    "last_activity": "2025-12-21 07:13:22",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 07:14:24 --> SSO验证失败: 登录状态已失效，请重新登录
+DEBUG - 2025-12-21 07:15:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 07:15:28 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 07:15:28 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 07:15:28 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 07:15:28 --> CheckLoginFilter：所有Cookie名称=["my_session","sso_login_token"]
+DEBUG - 2025-12-21 07:15:28 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 07:15:28 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 07:15:29 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 07:15:27",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 07:15:29 --> CheckLoginFilter：Token验证成功，用户信息={"user_id":2,"username":"badapple0412"}
+DEBUG - 2025-12-21 07:15:29 --> CheckLoginFilter：登录状态已同步到业务网站，用户ID=2
+DEBUG - 2025-12-21 07:15:30 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 07:15:28",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 07:15:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 07:15:33 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 07:15:30",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 07:15:33 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 07:15:33 --> CheckLoginFilter：业务网站已有登录状态，跳过检查
+DEBUG - 2025-12-21 07:15:34 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 07:15:32",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 07:16:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 07:16:03 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 07:15:34",
+    "time_since_last_activity": 28,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 07:16:03 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 07:16:03 --> CheckLoginFilter：业务网站已有登录状态，跳过检查
+DEBUG - 2025-12-21 07:16:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 07:16:17 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 07:16:17 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 07:16:17 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 07:16:17 --> CheckLoginFilter：所有Cookie名称=["sso_login_token","my_session"]
+DEBUG - 2025-12-21 07:16:17 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 07:16:17 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 07:16:18 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 07:16:04",
+    "last_activity": "2025-12-21 07:16:02",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 07:16:18 --> SSO验证失败: 登录状态已失效，请重新登录
+WARNING - 2025-12-21 07:16:18 --> CheckLoginFilter：Token验证失败，无法同步登录
+DEBUG - 2025-12-21 07:16:19 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-21 07:16:19 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-21 07:38:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 07:38:01 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 07:38:01 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 07:38:01 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 07:38:01 --> CheckLoginFilter：所有Cookie名称=["sso_login_token","my_session","ci_session"]
+DEBUG - 2025-12-21 07:38:01 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 07:38:01 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 07:38:03 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 07:16:04",
+    "last_activity": "2025-12-21 07:16:02",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 07:38:03 --> SSO验证失败: 登录状态已失效，请重新登录
+WARNING - 2025-12-21 07:38:03 --> CheckLoginFilter：Token验证失败，无法同步登录
+DEBUG - 2025-12-21 07:38:04 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-21 07:38:04 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-21 07:55:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 07:55:07 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 07:55:07 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 07:55:07 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 07:55:07 --> CheckLoginFilter：所有Cookie名称=["sso_login_token","my_session","ci_session"]
+DEBUG - 2025-12-21 07:55:07 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 07:55:07 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 07:55:08 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 07:16:04",
+    "last_activity": "2025-12-21 07:16:02",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 07:55:08 --> SSO验证失败: 登录状态已失效，请重新登录
+WARNING - 2025-12-21 07:55:08 --> CheckLoginFilter：Token验证失败，无法同步登录
+DEBUG - 2025-12-21 07:55:10 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-21 07:55:10 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-21 09:11:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 09:11:44 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 09:11:44 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 09:11:44 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 09:11:44 --> CheckLoginFilter：所有Cookie名称=["ci_session","my_session","sso_login_token"]
+DEBUG - 2025-12-21 09:11:44 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 09:11:44 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 09:11:46 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:11:29",
+    "time_since_last_activity": 16,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:11:46 --> CheckLoginFilter：Token验证成功，用户信息={"user_id":2,"username":"badapple0412"}
+DEBUG - 2025-12-21 09:11:46 --> CheckLoginFilter：登录状态已同步到业务网站，用户ID=2
+DEBUG - 2025-12-21 09:11:47 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:11:45",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:13:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 09:13:30 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 09:13:30 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 09:13:30 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 09:13:30 --> CheckLoginFilter：所有Cookie名称=["ci_session","my_session","sso_login_token"]
+DEBUG - 2025-12-21 09:13:30 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 09:13:30 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 09:13:32 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:13:24",
+    "time_since_last_activity": 7,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:13:32 --> CheckLoginFilter：Token验证成功，用户信息={"user_id":2,"username":"badapple0412"}
+DEBUG - 2025-12-21 09:13:32 --> CheckLoginFilter：登录状态已同步到业务网站，用户ID=2
+DEBUG - 2025-12-21 09:13:33 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:13:31",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:14:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 09:14:49 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 09:14:41",
+    "last_activity": "2025-12-21 09:13:40",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 09:14:49 --> SSO验证失败: 登录状态已失效，请重新登录
+DEBUG - 2025-12-21 09:14:49 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 09:14:49 --> CheckLoginFilter：业务网站已有登录状态，跳过检查
+DEBUG - 2025-12-21 09:14:50 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 09:14:41",
+    "last_activity": "2025-12-21 09:13:40",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 09:14:50 --> SSO验证失败: 登录状态已失效，请重新登录
+DEBUG - 2025-12-21 09:26:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 09:26:46 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 09:26:46 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 09:26:46 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 09:26:46 --> CheckLoginFilter：所有Cookie名称=["ci_session","my_session","sso_login_token"]
+DEBUG - 2025-12-21 09:26:46 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 09:26:46 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+ERROR - 2025-12-21 09:26:47 --> SSO验证异常: 22 : The requested URL returned error: 401
+ERROR - 2025-12-21 09:26:47 --> SSO验证堆栈: #0 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://usercent...')
+#3 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://usercent...', Array)
+#4 D:\repos\fanqulab\passport_cursor\demo\sso_site\app\Libraries\UserCenterClient.php(70): CodeIgniter\HTTP\CURLRequest->post('http://usercent...', Array)
+#5 D:\repos\fanqulab\passport_cursor\demo\sso_site\app\Filters\CheckLoginFilter.php(68): App\Libraries\UserCenterClient->verifyLogin('Bearer eyJ0eXAi...')
+#6 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\Filters\Filters.php(241): App\Filters\CheckLoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), NULL)
+#7 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore(Array)
+#8 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('', 'before')
+#9 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\repos\fanqulab\passport_cursor\demo\sso_site\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+WARNING - 2025-12-21 09:26:47 --> CheckLoginFilter：Token验证失败，无法同步登录
+ERROR - 2025-12-21 09:26:49 --> SSO验证异常: 22 : The requested URL returned error: 401
+ERROR - 2025-12-21 09:26:49 --> SSO验证堆栈: #0 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://usercent...')
+#3 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://usercent...', Array)
+#4 D:\repos\fanqulab\passport_cursor\demo\sso_site\app\Libraries\UserCenterClient.php(70): CodeIgniter\HTTP\CURLRequest->post('http://usercent...', Array)
+#5 D:\repos\fanqulab\passport_cursor\demo\sso_site\app\Controllers\Home.php(33): App\Libraries\UserCenterClient->verifyLogin(NULL)
+#6 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#7 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\repos\fanqulab\passport_cursor\demo\sso_site\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+DEBUG - 2025-12-21 09:26:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 09:26:56 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 09:26:56 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 09:26:56 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 09:26:56 --> CheckLoginFilter：所有Cookie名称=["ci_session","my_session","sso_login_token"]
+DEBUG - 2025-12-21 09:26:56 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 09:26:56 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+ERROR - 2025-12-21 09:26:57 --> SSO验证异常: 22 : The requested URL returned error: 401
+ERROR - 2025-12-21 09:26:57 --> SSO验证堆栈: #0 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://usercent...')
+#3 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://usercent...', Array)
+#4 D:\repos\fanqulab\passport_cursor\demo\sso_site\app\Libraries\UserCenterClient.php(70): CodeIgniter\HTTP\CURLRequest->post('http://usercent...', Array)
+#5 D:\repos\fanqulab\passport_cursor\demo\sso_site\app\Filters\CheckLoginFilter.php(68): App\Libraries\UserCenterClient->verifyLogin('Bearer eyJ0eXAi...')
+#6 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\Filters\Filters.php(241): App\Filters\CheckLoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), NULL)
+#7 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore(Array)
+#8 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('', 'before')
+#9 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\repos\fanqulab\passport_cursor\demo\sso_site\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+WARNING - 2025-12-21 09:26:57 --> CheckLoginFilter：Token验证失败，无法同步登录
+ERROR - 2025-12-21 09:26:58 --> SSO验证异常: 22 : The requested URL returned error: 401
+ERROR - 2025-12-21 09:26:58 --> SSO验证堆栈: #0 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://usercent...')
+#3 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://usercent...', Array)
+#4 D:\repos\fanqulab\passport_cursor\demo\sso_site\app\Libraries\UserCenterClient.php(70): CodeIgniter\HTTP\CURLRequest->post('http://usercent...', Array)
+#5 D:\repos\fanqulab\passport_cursor\demo\sso_site\app\Controllers\Home.php(33): App\Libraries\UserCenterClient->verifyLogin(NULL)
+#6 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#7 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 D:\repos\fanqulab\passport_cursor\demo\sso_site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\repos\fanqulab\passport_cursor\demo\sso_site\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+DEBUG - 2025-12-21 09:33:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 09:33:01 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 09:33:01 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 09:33:01 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 09:33:01 --> CheckLoginFilter：所有Cookie名称=["my_session","sso_login_token","ci_session"]
+DEBUG - 2025-12-21 09:33:01 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 09:33:01 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 09:33:02 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:32:55",
+    "time_since_last_activity": 6,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:33:02 --> CheckLoginFilter：Token验证成功，用户信息={"user_id":2,"username":"badapple0412"}
+DEBUG - 2025-12-21 09:33:02 --> CheckLoginFilter：登录状态已同步到业务网站，用户ID=2
+DEBUG - 2025-12-21 09:33:03 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:33:01",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:33:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 09:33:10 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:33:03",
+    "time_since_last_activity": 6,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:33:10 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 09:33:10 --> CheckLoginFilter：业务网站已有登录状态，跳过检查
+DEBUG - 2025-12-21 09:39:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 09:39:13 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 09:39:13 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 09:39:13 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 09:39:13 --> CheckLoginFilter：所有Cookie名称=["ci_session","my_session","sso_login_token"]
+DEBUG - 2025-12-21 09:39:13 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 09:39:13 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 09:39:15 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:39:00",
+    "time_since_last_activity": 14,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:39:15 --> CheckLoginFilter：Token验证成功，用户信息={"user_id":2,"username":"badapple0412"}
+DEBUG - 2025-12-21 09:39:15 --> CheckLoginFilter：登录状态已同步到业务网站，用户ID=2
+DEBUG - 2025-12-21 09:39:16 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:39:14",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:39:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 09:39:42 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 09:39:29",
+    "last_activity": "2025-12-21 09:39:27",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 09:39:42 --> SSO验证失败: 登录状态已失效，请重新登录
+DEBUG - 2025-12-21 09:39:42 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 09:39:42 --> CheckLoginFilter：业务网站已有登录状态，跳过检查
+DEBUG - 2025-12-21 09:39:43 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 09:39:29",
+    "last_activity": "2025-12-21 09:39:27",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 09:39:43 --> SSO验证失败: 登录状态已失效，请重新登录
+DEBUG - 2025-12-21 09:40:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 09:40:33 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 09:40:33 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 09:40:33 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 09:40:33 --> CheckLoginFilter：所有Cookie名称=["sso_clear_cache","my_session","sso_login_token","ci_session"]
+DEBUG - 2025-12-21 09:40:33 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 09:40:33 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 09:40:34 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:40:24",
+    "time_since_last_activity": 9,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:40:34 --> CheckLoginFilter：Token验证成功，用户信息={"user_id":2,"username":"badapple0412"}
+DEBUG - 2025-12-21 09:40:34 --> CheckLoginFilter：登录状态已同步到业务网站，用户ID=2
+DEBUG - 2025-12-21 09:40:35 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:40:33",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:40:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 09:40:41 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:40:34",
+    "time_since_last_activity": 6,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:40:41 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 09:40:41 --> CheckLoginFilter：业务网站已有登录状态，跳过检查
+DEBUG - 2025-12-21 09:41:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 09:41:20 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 09:41:20 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 09:41:20 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 09:41:20 --> CheckLoginFilter：所有Cookie名称=["my_session","sso_login_token"]
+DEBUG - 2025-12-21 09:41:20 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 09:41:20 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 09:41:21 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:41:14",
+    "time_since_last_activity": 6,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 09:41:21 --> CheckLoginFilter：Token验证成功，用户信息={"user_id":2,"username":"badapple0412"}
+DEBUG - 2025-12-21 09:41:21 --> CheckLoginFilter：登录状态已同步到业务网站，用户ID=2
+DEBUG - 2025-12-21 09:41:22 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 09:41:20",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 17:07:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 17:07:02 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 17:07:02 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 17:07:02 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 17:07:02 --> CheckLoginFilter：所有Cookie名称=["sso_login_token","my_session"]
+DEBUG - 2025-12-21 17:07:02 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 17:07:02 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 17:07:04 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "jwt_error": "The token has expired.",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-21 17:07:04 --> SSO验证失败: 未登录或登录状态已过期
+WARNING - 2025-12-21 17:07:04 --> CheckLoginFilter：Token验证失败，无法同步登录
+DEBUG - 2025-12-21 17:07:05 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未登录或登录状态已过期"
+}
+DEBUG - 2025-12-21 17:07:05 --> SSO验证失败: 未登录或登录状态已过期
+DEBUG - 2025-12-21 17:08:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 17:08:25 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 17:08:25 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 17:08:25 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 17:08:25 --> CheckLoginFilter：所有Cookie名称=["ci_session","my_session","sso_login_token"]
+DEBUG - 2025-12-21 17:08:25 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 17:08:25 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 17:08:26 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 17:08:00",
+    "time_since_last_activity": 25,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 17:08:26 --> CheckLoginFilter：Token验证成功，用户信息={"user_id":2,"username":"badapple0412"}
+DEBUG - 2025-12-21 17:08:26 --> CheckLoginFilter：登录状态已同步到业务网站，用户ID=2
+DEBUG - 2025-12-21 17:08:28 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 17:08:25",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 17:16:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 17:16:45 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 17:08:27",
+    "time_since_last_activity": 497,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 17:16:45 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 17:16:45 --> CheckLoginFilter：业务网站已有登录状态，跳过检查
+DEBUG - 2025-12-21 17:16:46 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 17:16:44",
+    "time_since_last_activity": 1,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 17:25:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 17:25:38 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 17:25:28",
+    "last_activity": "2025-12-21 17:25:26",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 17:25:38 --> SSO验证失败: 登录状态已失效，请重新登录
+DEBUG - 2025-12-21 17:25:38 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 17:25:38 --> CheckLoginFilter：业务网站已有登录状态，跳过检查
+DEBUG - 2025-12-21 17:25:40 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 17:25:28",
+    "last_activity": "2025-12-21 17:25:26",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 17:25:40 --> SSO验证失败: 登录状态已失效，请重新登录
+DEBUG - 2025-12-21 17:28:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 17:28:00 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 17:28:00 --> CheckLoginFilter：检查共享Cookie，完整名称=sso_login_token，前缀=(空)
+DEBUG - 2025-12-21 17:28:00 --> CheckLoginFilter：Cookie存在=是（长度：201）
+DEBUG - 2025-12-21 17:28:00 --> CheckLoginFilter：所有Cookie名称=["my_session","sso_login_token"]
+DEBUG - 2025-12-21 17:28:00 --> CheckLoginFilter：找到共享Cookie，开始验证Token
+DEBUG - 2025-12-21 17:28:00 --> CheckLoginFilter：Token值（前50字符）=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1c
+DEBUG - 2025-12-21 17:28:01 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 17:27:46",
+    "time_since_last_activity": 14,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 17:28:01 --> CheckLoginFilter：Token验证成功，用户信息={"user_id":2,"username":"badapple0412"}
+DEBUG - 2025-12-21 17:28:01 --> CheckLoginFilter：登录状态已同步到业务网站，用户ID=2
+DEBUG - 2025-12-21 17:28:02 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "remember_me": false,
+    "default_logout_time": 1800,
+    "last_activity": "2025-12-21 17:28:00",
+    "time_since_last_activity": 2,
+    "final_status": "登录状态有效"
+}
+DEBUG - 2025-12-21 17:28:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-21 17:28:39 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 17:28:30",
+    "last_activity": "2025-12-21 17:28:13",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 17:28:39 --> SSO验证失败: 登录状态已失效，请重新登录
+DEBUG - 2025-12-21 17:28:39 --> CheckLoginFilter：检查登录状态，loginType=1
+DEBUG - 2025-12-21 17:28:39 --> CheckLoginFilter：业务网站已有登录状态，跳过检查
+DEBUG - 2025-12-21 17:28:40 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": true,
+    "token_type": "JWT",
+    "auth_method": "JWT",
+    "user_id": 2,
+    "logout_time": "2025-12-21 17:28:30",
+    "last_activity": "2025-12-21 17:28:13",
+    "final_status": "用户已被退出登录"
+}
+DEBUG - 2025-12-21 17:28:40 --> SSO验证失败: 登录状态已失效，请重新登录

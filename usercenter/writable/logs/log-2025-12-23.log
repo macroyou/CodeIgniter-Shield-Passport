@@ -1,0 +1,456 @@
+DEBUG - 2025-12-23 18:47:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:47:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:47:54 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_002, app_secret长度=64
+DEBUG - 2025-12-23 18:47:54 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_002
+DEBUG - 2025-12-23 18:47:54 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:47:54 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:47:54 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:47:54 --> AppAuthFilter：应用授权验证成功，app_id=test_app_002, app_name=同域分站1
+DEBUG - 2025-12-23 18:47:54 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_002
+DEBUG - 2025-12-23 18:47:54 --> SSO verify接口：收到token，来源: None
+DEBUG - 2025-12-23 18:47:54 --> SSO verify接口：token值（前50字符）: 
+DEBUG - 2025-12-23 18:48:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:48:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:48:07 --> SSO登录：准备设置共享Cookie
+DEBUG - 2025-12-23 18:48:07 --> SSO登录：Cookie域名=.sso.my
+DEBUG - 2025-12-23 18:48:07 --> SSO登录：Token长度=201
+DEBUG - 2025-12-23 18:48:07 --> SSO登录：Token过期时间=3600秒
+DEBUG - 2025-12-23 18:48:07 --> SSO登录：Cookie已添加到RedirectResponse
+DEBUG - 2025-12-23 18:48:07 --> SSO登录：共享Cookie已设置，域名=.sso.my，路径=/，前缀=(空)，过期时间=3600秒，SameSite=Lax，Secure=false
+DEBUG - 2025-12-23 18:48:07 --> SSO登录：Cookie已添加到响应，完整信息={"name":"sso_login_token","domain":".sso.my","path":"\/","sameSite":"Lax","secure":false,"httpOnly":false}
+DEBUG - 2025-12-23 18:48:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:48:08 --> 更新用户活动时间：用户ID=2
+DEBUG - 2025-12-23 18:48:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:48:15 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_002, app_secret长度=64
+DEBUG - 2025-12-23 18:48:15 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_002
+DEBUG - 2025-12-23 18:48:15 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:48:15 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:48:15 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:48:15 --> AppAuthFilter：应用授权验证成功，app_id=test_app_002, app_name=同域分站1
+DEBUG - 2025-12-23 18:48:15 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_002
+DEBUG - 2025-12-23 18:48:15 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:48:15 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:48:15 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:48:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:48:16 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_002, app_secret长度=64
+DEBUG - 2025-12-23 18:48:16 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_002
+DEBUG - 2025-12-23 18:48:16 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:48:16 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:48:16 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:48:16 --> AppAuthFilter：应用授权验证成功，app_id=test_app_002, app_name=同域分站1
+DEBUG - 2025-12-23 18:48:16 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_002
+DEBUG - 2025-12-23 18:48:16 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:48:16 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:48:16 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:48:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:48:37 --> 更新用户活动时间：用户ID=2
+DEBUG - 2025-12-23 18:48:37 --> SSO退出：已清除共享Cookie（添加到RedirectResponse），域名=.sso.my，路径=/，前缀=(空)，过期时间=2025-12-23 17:48:37
+DEBUG - 2025-12-23 18:48:37 --> SSO退出：Cookie已添加到响应，完整信息={"name":"sso_login_token","domain":".sso.my","path":"\/","value":"(\u7a7a\u503c-\u5df2\u6e05\u9664)","expires":3533027834}
+DEBUG - 2025-12-23 18:48:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:48:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:48:45 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_002, app_secret长度=64
+DEBUG - 2025-12-23 18:48:45 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_002
+DEBUG - 2025-12-23 18:48:45 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:48:45 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:48:45 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:48:45 --> AppAuthFilter：应用授权验证成功，app_id=test_app_002, app_name=同域分站1
+DEBUG - 2025-12-23 18:48:45 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_002
+DEBUG - 2025-12-23 18:48:45 --> SSO verify接口：收到token，来源: None
+DEBUG - 2025-12-23 18:48:45 --> SSO verify接口：token值（前50字符）: 
+DEBUG - 2025-12-23 18:49:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:49:12 --> SSO登录：准备设置共享Cookie
+DEBUG - 2025-12-23 18:49:12 --> SSO登录：Cookie域名=.sso.my
+DEBUG - 2025-12-23 18:49:12 --> SSO登录：Token长度=201
+DEBUG - 2025-12-23 18:49:12 --> SSO登录：Token过期时间=3600秒
+DEBUG - 2025-12-23 18:49:12 --> SSO登录：Cookie已添加到RedirectResponse
+DEBUG - 2025-12-23 18:49:12 --> SSO登录：共享Cookie已设置，域名=.sso.my，路径=/，前缀=(空)，过期时间=3600秒，SameSite=Lax，Secure=false
+DEBUG - 2025-12-23 18:49:12 --> SSO登录：Cookie已添加到响应，完整信息={"name":"sso_login_token","domain":".sso.my","path":"\/","sameSite":"Lax","secure":false,"httpOnly":false}
+DEBUG - 2025-12-23 18:49:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:49:13 --> 更新用户活动时间：用户ID=2
+DEBUG - 2025-12-23 18:49:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:49:20 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_002, app_secret长度=64
+DEBUG - 2025-12-23 18:49:20 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_002
+DEBUG - 2025-12-23 18:49:20 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:49:20 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:49:20 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:49:20 --> AppAuthFilter：应用授权验证成功，app_id=test_app_002, app_name=同域分站1
+DEBUG - 2025-12-23 18:49:20 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_002
+DEBUG - 2025-12-23 18:49:20 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:49:20 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:49:20 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:49:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:49:21 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_002, app_secret长度=64
+DEBUG - 2025-12-23 18:49:21 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_002
+DEBUG - 2025-12-23 18:49:21 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:49:21 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:49:21 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:49:21 --> AppAuthFilter：应用授权验证成功，app_id=test_app_002, app_name=同域分站1
+DEBUG - 2025-12-23 18:49:21 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_002
+DEBUG - 2025-12-23 18:49:21 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:49:21 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:49:21 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:49:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:49:31 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_001, app_secret长度=64
+DEBUG - 2025-12-23 18:49:31 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_001
+DEBUG - 2025-12-23 18:49:31 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:49:31 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:49:31 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:49:31 --> AppAuthFilter：应用授权验证成功，app_id=test_app_001, app_name=主站
+DEBUG - 2025-12-23 18:49:31 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_001
+DEBUG - 2025-12-23 18:49:31 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:49:31 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:49:31 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:49:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:49:32 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_001, app_secret长度=64
+DEBUG - 2025-12-23 18:49:32 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_001
+DEBUG - 2025-12-23 18:49:32 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:49:32 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:49:32 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:49:32 --> AppAuthFilter：应用授权验证成功，app_id=test_app_001, app_name=主站
+DEBUG - 2025-12-23 18:49:32 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_001
+DEBUG - 2025-12-23 18:49:32 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:49:32 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:49:32 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:49:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:49:40 --> 更新用户活动时间：用户ID=2
+DEBUG - 2025-12-23 18:49:40 --> SSO退出：已清除共享Cookie（添加到RedirectResponse），域名=.sso.my，路径=/，前缀=(空)，过期时间=2025-12-23 17:49:40
+DEBUG - 2025-12-23 18:49:40 --> SSO退出：Cookie已添加到响应，完整信息={"name":"sso_login_token","domain":".sso.my","path":"\/","value":"(\u7a7a\u503c-\u5df2\u6e05\u9664)","expires":3533027960}
+DEBUG - 2025-12-23 18:49:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:49:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:49:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:49:53 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_001, app_secret长度=64
+DEBUG - 2025-12-23 18:49:53 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_001
+DEBUG - 2025-12-23 18:49:53 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:49:53 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:49:53 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:49:53 --> AppAuthFilter：应用授权验证成功，app_id=test_app_001, app_name=主站
+DEBUG - 2025-12-23 18:49:53 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_001
+DEBUG - 2025-12-23 18:49:53 --> SSO verify接口：收到token，来源: None
+DEBUG - 2025-12-23 18:49:53 --> SSO verify接口：token值（前50字符）: 
+DEBUG - 2025-12-23 18:49:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:49:57 --> AppAuthFilter：缺少应用授权信息，Content-Type=application/x-www-form-urlencoded
+DEBUG - 2025-12-23 18:49:57 --> AppAuthFilter：POST数据={"app_id":"0","app_secret":"0","debug":"1"}
+CRITICAL - 2025-12-23 18:49:58 --> CodeIgniter\HTTP\Exceptions\HTTPException: Failed to parse JSON string. Error: Syntax error
+[Method: POST, Route: api/sso/verify]
+in SYSTEMPATH\HTTP\IncomingRequest.php on line 534.
+ 1 SYSTEMPATH\HTTP\IncomingRequest.php(534): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidJSON('Syntax error')
+ 2 APPPATH\Filters\AppAuthFilter.php(60): CodeIgniter\HTTP\IncomingRequest->getJSON(true)
+ 3 SYSTEMPATH\Filters\Filters.php(241): App\Filters\AppAuthFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 4 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+ 5 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\Filters\Filters->run('api/sso/verify', 'before')
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-12-23 18:50:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:12 --> SSO登录：准备设置共享Cookie
+DEBUG - 2025-12-23 18:50:12 --> SSO登录：Cookie域名=.sso.my
+DEBUG - 2025-12-23 18:50:12 --> SSO登录：Token长度=201
+DEBUG - 2025-12-23 18:50:12 --> SSO登录：Token过期时间=3600秒
+DEBUG - 2025-12-23 18:50:12 --> SSO登录：Cookie已添加到RedirectResponse
+DEBUG - 2025-12-23 18:50:12 --> SSO登录：共享Cookie已设置，域名=.sso.my，路径=/，前缀=(空)，过期时间=3600秒，SameSite=Lax，Secure=false
+DEBUG - 2025-12-23 18:50:12 --> SSO登录：Cookie已添加到响应，完整信息={"name":"sso_login_token","domain":".sso.my","path":"\/","sameSite":"Lax","secure":false,"httpOnly":false}
+DEBUG - 2025-12-23 18:50:12 --> SSO登录：跨域网站登录，准备重定向并携带token，redirect_url=http://sso1.my/auth/loginback?redirect_url=http://sso1.my
+DEBUG - 2025-12-23 18:50:12 --> SSO登录：已将Cookie复制到redirect_url的重定向响应中
+DEBUG - 2025-12-23 18:50:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:13 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:50:13 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:50:13 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:50:13 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:50:13 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:50:13 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:50:13 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:50:13 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:50:13 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:50:14 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:50:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:16 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:50:16 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:50:16 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:50:16 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:50:16 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:50:16 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:50:16 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:50:16 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:50:16 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:50:16 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:50:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:17 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:50:17 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:50:17 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:50:17 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:50:17 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:50:17 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:50:17 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:50:17 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:50:17 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:50:17 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:50:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:25 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_001, app_secret长度=64
+DEBUG - 2025-12-23 18:50:25 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_001
+DEBUG - 2025-12-23 18:50:25 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:50:25 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:50:25 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:50:25 --> AppAuthFilter：应用授权验证成功，app_id=test_app_001, app_name=主站
+DEBUG - 2025-12-23 18:50:25 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_001
+DEBUG - 2025-12-23 18:50:25 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:50:25 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:50:25 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:50:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:26 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_001, app_secret长度=64
+DEBUG - 2025-12-23 18:50:26 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_001
+DEBUG - 2025-12-23 18:50:26 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:50:26 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:50:26 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:50:26 --> AppAuthFilter：应用授权验证成功，app_id=test_app_001, app_name=主站
+DEBUG - 2025-12-23 18:50:26 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_001
+DEBUG - 2025-12-23 18:50:26 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:50:26 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:50:26 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:50:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:33 --> 更新用户活动时间：用户ID=2
+DEBUG - 2025-12-23 18:50:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:42 --> 更新用户活动时间：用户ID=2
+DEBUG - 2025-12-23 18:50:42 --> SSO退出：已清除共享Cookie（添加到RedirectResponse），域名=.sso.my，路径=/，前缀=(空)，过期时间=2025-12-23 17:50:42
+DEBUG - 2025-12-23 18:50:42 --> SSO退出：Cookie已添加到响应，完整信息={"name":"sso_login_token","domain":".sso.my","path":"\/","value":"(\u7a7a\u503c-\u5df2\u6e05\u9664)","expires":3533028084}
+DEBUG - 2025-12-23 18:50:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:48 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_002, app_secret长度=64
+DEBUG - 2025-12-23 18:50:48 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_002
+DEBUG - 2025-12-23 18:50:48 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:50:48 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:50:48 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:50:48 --> AppAuthFilter：应用授权验证成功，app_id=test_app_002, app_name=同域分站1
+DEBUG - 2025-12-23 18:50:48 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_002
+DEBUG - 2025-12-23 18:50:48 --> SSO verify接口：收到token，来源: None
+DEBUG - 2025-12-23 18:50:48 --> SSO verify接口：token值（前50字符）: 
+DEBUG - 2025-12-23 18:50:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:50 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_001, app_secret长度=64
+DEBUG - 2025-12-23 18:50:50 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_001
+DEBUG - 2025-12-23 18:50:50 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:50:50 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:50:50 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:50:50 --> AppAuthFilter：应用授权验证成功，app_id=test_app_001, app_name=主站
+DEBUG - 2025-12-23 18:50:50 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_001
+DEBUG - 2025-12-23 18:50:50 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:50:50 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:50:50 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:50:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:50:52 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_001, app_secret长度=64
+DEBUG - 2025-12-23 18:50:52 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_001
+DEBUG - 2025-12-23 18:50:52 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:50:52 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:50:52 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:50:52 --> AppAuthFilter：应用授权验证成功，app_id=test_app_001, app_name=主站
+DEBUG - 2025-12-23 18:50:52 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_001
+DEBUG - 2025-12-23 18:50:52 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:50:52 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:50:52 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:51:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:51:03 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_001, app_secret长度=64
+DEBUG - 2025-12-23 18:51:03 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_001
+DEBUG - 2025-12-23 18:51:03 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:51:03 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:51:03 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:51:03 --> AppAuthFilter：应用授权验证成功，app_id=test_app_001, app_name=主站
+DEBUG - 2025-12-23 18:51:03 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_001
+DEBUG - 2025-12-23 18:51:03 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:51:03 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:51:03 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:51:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:51:04 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_001, app_secret长度=64
+DEBUG - 2025-12-23 18:51:04 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_001
+DEBUG - 2025-12-23 18:51:04 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:51:04 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:51:04 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:51:04 --> AppAuthFilter：应用授权验证成功，app_id=test_app_001, app_name=主站
+DEBUG - 2025-12-23 18:51:04 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_001
+DEBUG - 2025-12-23 18:51:04 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:51:04 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:51:04 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:51:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:51:13 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:51:13 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:51:13 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:51:13 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:51:13 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:51:13 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:51:13 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:51:13 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:51:13 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:51:13 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:51:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:51:14 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:51:14 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:51:14 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:51:14 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:51:14 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:51:14 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:51:14 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:51:14 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:51:14 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:51:14 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:51:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:51:34 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:51:34 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:51:34 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:51:34 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:51:34 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:51:34 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:51:34 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:51:34 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:51:34 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:51:34 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:51:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:51:36 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:51:36 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:51:36 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:51:36 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:51:36 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:51:36 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:51:36 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:51:36 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:51:36 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:51:36 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:54:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:54:48 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:54:48 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:54:48 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:54:48 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:54:48 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:54:48 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:54:48 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:54:48 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:54:48 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:54:48 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:54:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:54:49 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:54:49 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:54:49 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:54:49 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:54:49 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:54:49 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:54:49 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:54:49 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:54:49 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:54:49 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:55:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:02 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_002, app_secret长度=64
+DEBUG - 2025-12-23 18:55:02 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_002
+DEBUG - 2025-12-23 18:55:02 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:55:02 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:55:02 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:55:02 --> AppAuthFilter：应用授权验证成功，app_id=test_app_002, app_name=同域分站1
+DEBUG - 2025-12-23 18:55:02 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_002
+DEBUG - 2025-12-23 18:55:02 --> SSO verify接口：收到token，来源: None
+DEBUG - 2025-12-23 18:55:02 --> SSO verify接口：token值（前50字符）: 
+DEBUG - 2025-12-23 18:55:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:05 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:55:05 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:55:05 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:55:05 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:55:05 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:55:05 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:55:05 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:55:05 --> SSO verify接口：收到token，来源: None
+DEBUG - 2025-12-23 18:55:05 --> SSO verify接口：token值（前50字符）: 
+DEBUG - 2025-12-23 18:55:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:18 --> SSO登录：准备设置共享Cookie
+DEBUG - 2025-12-23 18:55:18 --> SSO登录：Cookie域名=.sso.my
+DEBUG - 2025-12-23 18:55:18 --> SSO登录：Token长度=201
+DEBUG - 2025-12-23 18:55:18 --> SSO登录：Token过期时间=3600秒
+DEBUG - 2025-12-23 18:55:18 --> SSO登录：Cookie已添加到RedirectResponse
+DEBUG - 2025-12-23 18:55:18 --> SSO登录：共享Cookie已设置，域名=.sso.my，路径=/，前缀=(空)，过期时间=3600秒，SameSite=Lax，Secure=false
+DEBUG - 2025-12-23 18:55:18 --> SSO登录：Cookie已添加到响应，完整信息={"name":"sso_login_token","domain":".sso.my","path":"\/","sameSite":"Lax","secure":false,"httpOnly":false}
+DEBUG - 2025-12-23 18:55:18 --> SSO登录：跨域网站登录，准备重定向并携带token，redirect_url=http://sso1.my/auth/loginback?redirect_url=http://sso1.my
+DEBUG - 2025-12-23 18:55:18 --> SSO登录：已将Cookie复制到redirect_url的重定向响应中
+DEBUG - 2025-12-23 18:55:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:20 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:55:20 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:55:20 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:55:20 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:55:20 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:55:20 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:55:20 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:55:20 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:55:20 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:55:20 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:55:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:23 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:55:23 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:55:23 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:55:23 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:55:23 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:55:23 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:55:23 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:55:23 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:55:23 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:55:23 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:55:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:24 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:55:24 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:55:24 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:55:24 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:55:24 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:55:24 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:55:24 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:55:24 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:55:24 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:55:24 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:55:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:30 --> 更新用户活动时间：用户ID=2
+DEBUG - 2025-12-23 18:55:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:34 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_002, app_secret长度=64
+DEBUG - 2025-12-23 18:55:34 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_002
+DEBUG - 2025-12-23 18:55:34 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:55:34 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:55:34 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:55:34 --> AppAuthFilter：应用授权验证成功，app_id=test_app_002, app_name=同域分站1
+DEBUG - 2025-12-23 18:55:34 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_002
+DEBUG - 2025-12-23 18:55:34 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:55:34 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:55:34 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:55:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:36 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_002, app_secret长度=64
+DEBUG - 2025-12-23 18:55:36 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_002
+DEBUG - 2025-12-23 18:55:36 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:55:36 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:55:36 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:55:36 --> AppAuthFilter：应用授权验证成功，app_id=test_app_002, app_name=同域分站1
+DEBUG - 2025-12-23 18:55:36 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_002
+DEBUG - 2025-12-23 18:55:36 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:55:36 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:55:36 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:55:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:55:45 --> 更新用户活动时间：用户ID=2
+DEBUG - 2025-12-23 18:55:45 --> SSO退出：已清除共享Cookie（添加到RedirectResponse），域名=.sso.my，路径=/，前缀=(空)，过期时间=2025-12-23 17:55:45
+DEBUG - 2025-12-23 18:55:45 --> SSO退出：Cookie已添加到响应，完整信息={"name":"sso_login_token","domain":".sso.my","path":"\/","value":"(\u7a7a\u503c-\u5df2\u6e05\u9664)","expires":3533028690}
+DEBUG - 2025-12-23 18:55:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:56:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:56:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:56:05 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:56:05 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:56:05 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:56:05 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:56:05 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:56:05 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:56:05 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:56:05 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:56:05 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:56:05 --> SSO verify接口：JWT验证成功，user_id=2
+DEBUG - 2025-12-23 18:56:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-23 18:56:06 --> AppAuthFilter：读取到应用授权信息，app_id=test_app_003, app_secret长度=64
+DEBUG - 2025-12-23 18:56:06 --> ApplicationModel::verifyApplication：开始验证，app_id=test_app_003
+DEBUG - 2025-12-23 18:56:06 --> ApplicationModel::verifyApplication：请求的app_secret长度=64
+DEBUG - 2025-12-23 18:56:06 --> ApplicationModel::verifyApplication：数据库中的app_secret长度=64
+DEBUG - 2025-12-23 18:56:06 --> ApplicationModel::verifyApplication：密钥验证成功
+DEBUG - 2025-12-23 18:56:06 --> AppAuthFilter：应用授权验证成功，app_id=test_app_003, app_name=跨域分站001
+DEBUG - 2025-12-23 18:56:06 --> SSO verify接口：使用Filter验证的应用信息，app_id=test_app_003
+DEBUG - 2025-12-23 18:56:06 --> SSO verify接口：收到token，来源: Header
+DEBUG - 2025-12-23 18:56:06 --> SSO verify接口：token值（前50字符）: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3
+DEBUG - 2025-12-23 18:56:06 --> SSO verify接口：JWT验证成功，user_id=2

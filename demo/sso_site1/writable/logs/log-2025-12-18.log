@@ -1,0 +1,158 @@
+ERROR - 2025-12-18 07:53:46 --> SSO验证失败: 22 : The requested URL returned error: 401
+ERROR - 2025-12-18 07:54:03 --> SSO验证失败: 22 : The requested URL returned error: 401
+ERROR - 2025-12-18 07:54:23 --> SSO验证失败: 22 : The requested URL returned error: 401
+ERROR - 2025-12-18 07:57:37 --> SSO验证失败: 22 : The requested URL returned error: 401
+ERROR - 2025-12-18 07:58:36 --> SSO验证失败: 22 : The requested URL returned error: 401
+ERROR - 2025-12-18 08:01:52 --> SSO验证失败: 22 : The requested URL returned error: 401
+ERROR - 2025-12-18 08:01:56 --> SSO验证失败: 22 : The requested URL returned error: 401
+ERROR - 2025-12-18 08:05:39 --> SSO验证失败: 22 : The requested URL returned error: 500
+ERROR - 2025-12-18 08:08:45 --> SSO验证失败: 22 : The requested URL returned error: 500
+ERROR - 2025-12-18 08:09:23 --> SSO验证失败: 22 : The requested URL returned error: 500
+ERROR - 2025-12-18 08:09:51 --> SSO验证失败: 22 : The requested URL returned error: 500
+ERROR - 2025-12-18 08:10:38 --> SSO验证失败: 22 : The requested URL returned error: 500
+DEBUG - 2025-12-18 08:10:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-18 08:10:41 --> SSO验证失败: 22 : The requested URL returned error: 500
+DEBUG - 2025-12-18 08:11:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:11:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:11:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:12:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:58:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 08:59:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:43:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 10:43:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 11:24:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:45:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 15:45:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:29:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:29:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:30:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 16:34:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:10:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:16:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-18 17:16:02 --> Error: Call to undefined method App\Libraries\UserCenterClient::httpPost()
+[Method: GET, Route: /]
+in APPPATH\Libraries\UserCenterClient.php on line 40.
+ 1 APPPATH\Controllers\Home.php(21): App\Libraries\UserCenterClient->verifyLogin(null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-12-18 17:21:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:21:10 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-18 17:21:10 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-18 17:27:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:01 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-18 17:27:01 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-18 17:27:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:11 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-18 17:27:11 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-18 17:27:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:39 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-18 17:27:39 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-18 17:27:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:27:46 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-18 17:27:46 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-18 17:29:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:22 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-18 17:29:22 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-18 17:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:39 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-18 17:29:39 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-18 17:29:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:43 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-18 17:29:43 --> SSO验证失败: 登录状态已过期或无效
+DEBUG - 2025-12-18 17:29:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-18 17:29:49 --> SSO验证调试信息: {
+    "app_verified": true,
+    "token_provided": false,
+    "token_type": "None",
+    "final_status": "未找到用户",
+    "session_name": "ci_session",
+    "cookies": [],
+    "headers": {
+        "Authorization": ""
+    }
+}
+DEBUG - 2025-12-18 17:29:49 --> SSO验证失败: 登录状态已过期或无效
